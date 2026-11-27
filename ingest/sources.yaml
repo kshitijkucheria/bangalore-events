@@ -1,0 +1,18 @@
+# Event sources. Each entry runs on its own; a failure in one never breaks the others.
+#
+#   name:               unique id, shown as the source badge on the site
+#   type:               adapter: ical (phase 2 adds: hasgeek, jsonld)
+#   enabled:            true/false
+#   bangalore_specific: true if the feed only lists Bangalore events
+#                       (lets online events through the Bangalore filter)
+#   url:                feed URL (ical)
+
+user_agent: "blr-events-bot/0.1 (personal, non-commercial event dashboard)"
+
+sources:
+  - name: luma-bengaluru
+    type: ical
+    enabled: true
+    bangalore_specific: true
+    # luma.com/bengaluru -> "Add iCal Subscription"
+    url: "https://api.luma.com/ics/get?entity=discover&id=discplace-G0tGUVYwl7T17Sb"

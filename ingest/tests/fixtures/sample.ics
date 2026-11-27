@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test//fixture//EN
+X-WR-CALNAME:Test Bengaluru
+BEGIN:VEVENT
+UID:evt-utc@test
+SUMMARY:AI Builders Meetup
+DTSTART:20261201T130000Z
+DTEND:20261201T153000Z
+DESCRIPTION:Get up-to-date information at: https://luma.com/abc123\n\nJoin us for demos of LLM agents and pizza.
+LOCATION:Bhive Workspace\, 5th Block\, Koramangala\, Bengaluru\, Karnataka 560095\, India
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-tzid@test
+SUMMARY:Founders Breakfast
+DTSTART;TZID=Asia/Kolkata:20261202T083000
+DTEND;TZID=Asia/Kolkata:20261202T100000
+URL:https://example.com/founders-breakfast
+DESCRIPTION:A casual breakfast for startup founders.
+LOCATION:Third Wave Coffee\, 100 Feet Road\, Indiranagar\, Bangalore
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-naive@test
+SUMMARY:Floating Time Jam
+DTSTART:20261203T190000
+DTEND:20261203T210000
+DESCRIPTION:Acoustic jam night. Details: https://example.com/jam
+LOCATION:Some Cafe
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-allday@test
+SUMMARY:Bengaluru Art Weekend
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+URL:https://example.com/art-weekend
+LOCATION:Chitrakala Parishath\, Kumarakrupa Road\, Bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-zoom@test
+SUMMARY:Remote Python Study Group
+DTSTART:20261204T123000Z
+DTEND:20261204T133000Z
+DESCRIPTION:Event link: https://zoom.us/j/123456 and page https://luma.com/py-study
+LOCATION:https://zoom.us/j/123456
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-empty-online@test
+SUMMARY:Women in Tech Webinar
+DTSTART:20261206T110000Z
+DESCRIPTION:This is an online event. RSVP at https://luma.com/wit
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-cancelled@test
+SUMMARY:Cancelled Thing
+STATUS:CANCELLED
+DTSTART:20261207T110000Z
+URL:https://example.com/cancelled
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-geo@test
+SUMMARY:Cubbon Park Run
+DTSTART:20261208T010000Z
+URL:https://example.com/run
+LOCATION:Cubbon Park
+GEO:12.9763;77.5929
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-nourl@test
+SUMMARY:No Link Event
+DTSTART:20261209T110000Z
+LOCATION:Somewhere\, Bengaluru
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261211T083000Z
+DTEND:20261211T113000Z
+ORGANIZER;CN="Some Host":MAILTO:calendar-invite@lu.ma
+UID:evt-luma-hidden@events.lu.ma
+SUMMARY:Hidden Address Mixer
+DESCRIPTION:Get up-to-date information at: https://luma.com/hidden1\n\nAd
+ dress:\nCheck event page for more details.\n\nA founders mixer. Approve
+ d guests get the address.\n\nHosted by Some Host
+LOCATION:https://luma.com/event/evt-luma-hidden
+GEO:12.9696;77.6128
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261212T053000Z
+UID:evt-luma-addr@events.lu.ma
+SUMMARY:Builders Day
+DESCRIPTION:Get up-to-date information at: https://luma.com/builders\n\nAd
+ dress:\nWeWork Galaxy\nBengaluru, India\n\nBring a laptop.
+LOCATION:WeWork Galaxy\, 43\, Residency Rd\, Bengaluru\, Karnataka 560025\, India
+GEO:12.9719;77.6081
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-ny@test
+SUMMARY:New York Time Event
+DTSTART;TZID=America/New_York:20261210T090000
+DTEND;TZID=America/New_York:20261210T100000
+URL:https://example.com/ny
+LOCATION:Online
+END:VEVENT
+END:VCALENDAR

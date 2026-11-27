@@ -46,15 +46,15 @@
   {
     "id": "d4fb71050e8452e4",
     "title": "ADS Watch Party November 2026 | Meetup #134",
-    "description": "We are delighted to invite you to our next meetup on Saturday, 28th Nov at the Google office.\n📅 Date: Saturday, 28th November\n🕒 10:00 AM – 2:00 PM\n📍 Venue: Google Kyoto Office, Bengaluru\nAgenda:\nThe watch party will include a stream of following videos, along with in person discussion + Q&A where we will be joined by Googlers.\nThe Android dev career path\nWhat's new in Android dev tools\nMaster Android tracing and profiling\nJoin the BlrDroid whatsapp community for important…",
+    "description": "We are delighted to invite you to our next meetup on Saturday, 28th Nov at the Google office.\n📅 Date: Saturday, 28th November\n🕒 10:00 AM – 2:00 PM\n📍 Venue: Google Ananta , Mahadevapura, Bengaluru\nAgenda:\nThe watch party will include a stream of following videos, along with in person discussion + Q&A where we will be joined by Googlers.\nThe Android dev career path\nWhat's new in Android dev tools\nMaster Android tracing and profiling\nJoin the BlrDroid whatsapp community for important…",
     "start": "2026-11-28T10:00:00+05:30",
     "end": "2026-11-28T14:30:00+05:30",
     "all_day": false,
-    "venue": "Google Bangalore - Kyoto Campus",
-    "address": "Google Bangalore - Kyoto Campus, Bagmane Capital Park, Kyoto West Tower, Dodanakundi, Circle, Marathahalli Post, Mahadevapura, Bengaluru, Karnataka 560048, India",
-    "area": "Marathahalli",
-    "lat": 12.9850573,
-    "lon": 77.7018676,
+    "venue": "Google Ananta",
+    "address": "Google Ananta, Mahadevapura, Bengaluru, Karnataka 560037, India",
+    "area": null,
+    "lat": 12.9825603,
+    "lon": 77.6916342,
     "is_online": false,
     "category": "community",
     "price": null,
@@ -63,7 +63,7 @@
     "image": null,
     "source": "luma-bengaluru",
     "also_on": [],
-    "fetched_at": "2026-11-27T19:29:47+05:30"
+    "fetched_at": "2026-11-27T23:33:03+05:30"
   },
   {
     "id": "7189203dcce2e151",

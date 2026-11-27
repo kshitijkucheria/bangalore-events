@@ -6,6 +6,7 @@ import { fmtDayHeader } from "./lib/dates";
 import { FilterBar } from "./components/FilterBar";
 import { EventCard } from "./components/EventCard";
 import { Footer } from "./components/Footer";
+import { useInstallPrompt } from "./lib/install";
 
 const BASE = import.meta.env.BASE_URL;
 
@@ -23,6 +24,7 @@ export default function App() {
   const [search, setSearch] = useState("");
   const [now, setNow] = useState(() => new Date());
   const [offline, setOffline] = useState(() => typeof navigator !== "undefined" && !navigator.onLine);
+  const install = useInstallPrompt();
 
   useEffect(() => {
     let cancelled = false;
@@ -78,12 +80,21 @@ export default function App() {
 
   return (
     <div className="mx-auto min-h-dvh max-w-2xl px-4 pt-[max(1rem,env(safe-area-inset-top))]">
-      <header className="mb-3 flex items-baseline justify-between">
+      <header className="mb-3 flex items-center gap-3">
         <h1 className="text-xl font-bold tracking-tight">Bangalore Events</h1>
         {load.state === "ready" && (
           <span className="text-sm text-gray-500 dark:text-gray-400">
             {count} event{count === 1 ? "" : "s"}
           </span>
+        )}
+        {install && (
+          <button
+            type="button"
+            onClick={install}
+            className="ml-auto rounded-full bg-indigo-600 px-3 py-1.5 text-sm font-medium text-white shadow-sm active:bg-indigo-700 dark:bg-indigo-500"
+          >
+            Install app
+          </button>
         )}
       </header>
 

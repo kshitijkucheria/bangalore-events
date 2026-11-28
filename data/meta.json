@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T12:34:07+05:30",
-  "total_events": 18,
+  "generated_at": "2026-11-28T18:23:28+05:30",
+  "total_events": 14,
   "sources": {
     "luma-bengaluru": {
       "status": "ok",
-      "count": 18,
-      "last_success": "2026-11-28T12:34:07+05:30",
+      "count": 14,
+      "last_success": "2026-11-28T18:23:28+05:30",
       "error": null
     }
   }

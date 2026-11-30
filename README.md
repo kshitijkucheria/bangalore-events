@@ -58,10 +58,32 @@ to change it (CI sets it from the repo name automatically).
 
 2. Run `python -m ingest -v` and check the count in the log.
 
-Any iCal feed works with `type: ical`. For a new kind of source, add a class in
-`ingest/ingest/sources/` that implements `fetch() -> list[Event]`, register it in
-`sources/__init__.py`, and use `PoliteFetcher` for every request (User-Agent, robots.txt,
-2 s per host, retries).
+Any iCal feed works with `type: ical`. For a Luma community calendar, open the calendar on
+Luma → Subscribe → "Add iCal Subscription" and copy the URL (there's a commented template in
+`sources.yaml`).
+
+**Listing pages with structured data** use `type: jsonld`. It reads only the
+`schema.org/Event` JSON-LD a page publishes. It never scrapes HTML, and it never opens
+individual event pages:
+
+```yaml
+- name: allevents
+  type: jsonld
+  enabled: true
+  max_pages: 3                     # how many start_urls to fetch per run
+  start_urls:
+    - { url: "https://allevents.in/bangalore/music", category: music }   # category hint for that page
+    - "https://allevents.in/bangalore/all"
+```
+
+If a page has no Event JSON-LD, the source shows as `failed` with "no schema.org Event JSON-LD"
+instead of guessing. AllEvents and District are configured but **off by default**; set
+`enabled: true` to switch them on.
+
+For a new kind of source, add a class in `ingest/ingest/sources/` that implements
+`fetch() -> list[Event]`, register it in `sources/__init__.py`, and use `PoliteFetcher` for
+every request. It sends the User-Agent, follows robots.txt (including `*`/`$` wildcards and
+`Crawl-delay`), waits 2 s between requests to a host, and retries.
 
 Areas and category keywords live at the top of `ingest/ingest/normalize.py`, so you can extend them there.
 

@@ -49,6 +49,22 @@ def test_not_merged_when_both_venues_differ():
     assert len(dedupe([a, b])) == 2
 
 
+def test_date_only_listing_merges_into_timed_listing_same_day():
+    dated = ev("a", "allevents", "Sonu Nigam - The Revolution India Tour", start="2026-12-06T00:00:00+05:30",
+               all_day=True, time_known=False, venue="KTPO Whitefield", image="https://i")
+    timed = ev("d", "district", "Sonu Nigam - The Revolution India Tour | Bengaluru",
+               start="2026-12-06T19:00:00+05:30", venue="KTPO, Whitefield", price="₹2,099")
+    out = dedupe([dated, timed])
+    assert len(out) == 1
+    assert out[0].source == "district" and out[0].also_on == ["allevents"]
+
+
+def test_date_only_does_not_merge_across_days():
+    dated = ev("a", "x", "Python Meetup", start="2026-12-06T00:00:00+05:30", all_day=True, time_known=False)
+    timed = ev("b", "y", "Python Meetup", start="2026-12-07T10:00:00+05:30")
+    assert len(dedupe([dated, timed])) == 2
+
+
 def test_three_way_merge_collects_all_sources():
     a = ev("a", "x", "Python Meetup")
     b = ev("b", "y", "Python Meetup", description="more")

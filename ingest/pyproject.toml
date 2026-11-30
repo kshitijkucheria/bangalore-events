@@ -13,11 +13,11 @@ dependencies = [
     "python-dateutil>=2.9",
     "rapidfuzz>=3.9",
     "pyyaml>=6.0",
+    "extruct>=0.17",
 ]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
-# Phase 2 (JSON-LD adapter) will add: extruct
 
 [tool.setuptools]
 packages = ["ingest", "ingest.sources"]

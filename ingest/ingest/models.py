@@ -29,6 +29,7 @@ FIELD_ORDER = (
     "start",
     "end",
     "all_day",
+    "time_known",
     "venue",
     "address",
     "area",
@@ -75,6 +76,9 @@ class Event:
     description: str = ""
     end: str | None = None
     all_day: bool = False
+    # False when the source gave only a date for something that has a time
+    # (e.g. a concert on a listing page). Shown as "time on event page".
+    time_known: bool = True
     venue: str | None = None
     address: str | None = None
     area: str | None = None
@@ -105,6 +109,10 @@ class Event:
         if self.all_day:
             return self.start_dt + timedelta(days=1)
         return self.start_dt + timedelta(hours=3)
+
+    def richness(self) -> int:
+        """Dedupe keeps the richer record: filled-in fields, plus a bonus for a real start time."""
+        return self.filled_count() + (2 if self.time_known and not self.all_day else 0)
 
     def filled_count(self) -> int:
         n = 0

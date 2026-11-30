@@ -129,7 +129,10 @@ export default function App() {
     if (view === "saved") return { hero: null, groups: groupByDay(savedEvents, now) };
     const [from] = dateBounds(effective, now);
     const sorted = [...visible].sort((a, b) => a.start.localeCompare(b.start));
-    const hero = showHero ? (sorted[0] ?? null) : null;
+    // Skip multi-day runs (exhibitions, month-long attractions): they would sit here every day.
+    const hero = showHero
+      ? (sorted.find((e) => effectiveEnd(e).getTime() - new Date(e.start).getTime() <= 24 * 3_600_000) ?? null)
+      : null;
     return { hero, groups: groupByDay(hero ? visible.filter((e) => e !== hero) : visible, from) };
   }, [view, savedEvents, visible, effective, now, showHero]);
 

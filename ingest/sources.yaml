@@ -1,11 +1,14 @@
-# Event sources. Each entry runs on its own; a failure in one never breaks the others.
+﻿# Event sources. Each entry runs on its own; a failure in one never breaks the others.
 #
 #   name:               unique id, shown as the source badge on the site
-#   type:               adapter: ical (phase 2 adds: hasgeek, jsonld)
+#   type:               adapter: ical | jsonld
 #   enabled:            true/false
 #   bangalore_specific: true if the feed only lists Bangalore events
 #                       (lets online events through the Bangalore filter)
 #   url:                feed URL (ical)
+#   start_urls:         listing pages (jsonld); an entry can be {url, category} to hint
+#                       the category of every event on that page
+#   max_pages:          how many start_urls to fetch per run (jsonld, default 3)
 
 user_agent: "blr-events-bot/0.1 (personal, non-commercial event dashboard)"
 
@@ -16,3 +19,48 @@ sources:
     bangalore_specific: true
     # luma.com/bengaluru -> "Add iCal Subscription"
     url: "https://api.luma.com/ics/get?entity=discover&id=discplace-G0tGUVYwl7T17Sb"
+
+  # --- Luma community calendars --------------------------------------------------
+  # On a calendar's Luma page: "Subscribe" -> "Add iCal Subscription", copy the URL.
+  # Copy this block once per calendar; give each a unique name.
+  # - name: luma-some-community
+  #   type: ical
+  #   enabled: true
+  #   bangalore_specific: false   # true only if the calendar is Bangalore-only
+  #   url: "https://api.luma.com/ics/get?entity=calendar&id=cal-XXXX"
+
+  # --- Listing pages with schema.org/Event JSON-LD ---------------------------------
+  # Both checked on 2026-11-30: robots.txt allows these pages and they publish
+  # Event JSON-LD. Listing pages only, never individual event pages.
+  # Set enabled: false to switch one off.
+
+  # AllEvents: dates only (no times) on listing pages; images, some prices.
+  - name: allevents
+    type: jsonld
+    enabled: true
+    max_pages: 3
+    start_urls:
+      - { url: "https://allevents.in/bangalore/music", category: music }
+      - { url: "https://allevents.in/bangalore/comedy", category: comedy }
+      - "https://allevents.in/bangalore/all"
+
+  # District (Zomato): exact times, prices, images. One page per category, because
+  # the main /events/ page picks its city from the visitor's location.
+  - name: district
+    type: jsonld
+    enabled: true
+    max_pages: 9
+    start_urls:
+      - { url: "https://www.district.in/events/music-in-bengaluru-book-tickets", category: music }
+      - { url: "https://www.district.in/events/nightlife-in-bengaluru-book-tickets", category: music }
+      - "https://www.district.in/events/performances-in-bengaluru-book-tickets"
+      - { url: "https://www.district.in/events/food-drinks-in-bengaluru-book-tickets", category: food }
+      - { url: "https://www.district.in/events/sports-events-in-bengaluru-book-tickets", category: sports }
+      - { url: "https://www.district.in/events/fitness-events-in-bengaluru-book-tickets", category: wellness }
+      - { url: "https://www.district.in/events/screenings-in-bengaluru-book-tickets", category: arts }
+      - { url: "https://www.district.in/events/fests-fairs-in-bengaluru-book-tickets", category: community }
+      - "https://www.district.in/events/conferences-in-bengaluru-book-tickets"
+
+  # Not added (checked 2026-11-30):
+  # - Hasgeek https://hasgeek.github.io/events/api/all.json is empty (no events at all).
+  # - Ticket Fairy has a free public API, but 0 upcoming Bangalore events (2 in all of India).

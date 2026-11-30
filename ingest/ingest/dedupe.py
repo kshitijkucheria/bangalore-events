@@ -10,6 +10,7 @@ from rapidfuzz import fuzz
 from .models import Event
 
 START_TOLERANCE = timedelta(minutes=30)
+LOOKBACK = timedelta(days=1)  # date-only listings start at midnight
 TITLE_THRESHOLD = 85
 VENUE_THRESHOLD = 70
 
@@ -22,8 +23,17 @@ def _same_url(a: Event, b: Event) -> bool:
     return _norm(a.url.rstrip("/")) == _norm(b.url.rstrip("/"))
 
 
+def _times_match(a: Event, b: Event) -> bool:
+    """Start within 30 minutes, or one only has a date and both are on that day."""
+    if abs(a.start_dt - b.start_dt) <= START_TOLERANCE:
+        return True
+    if a.all_day or b.all_day:
+        return a.start_dt.date() == b.start_dt.date()
+    return False
+
+
 def is_duplicate(a: Event, b: Event) -> bool:
-    if abs(a.start_dt - b.start_dt) > START_TOLERANCE:
+    if not _times_match(a, b):
         return False
     if _same_url(a, b):
         return True
@@ -43,15 +53,16 @@ def _merge(keep: Event, drop: Event) -> Event:
 
 
 def dedupe(events: list[Event]) -> list[Event]:
-    """Returns a new list with duplicates merged. Keeps the record with more
-    filled-in fields (ties: the one seen first) and lists the other's source in also_on."""
+    """Returns a new list with duplicates merged. Keeps the richer record (more
+    filled-in fields, real start time; ties: the one seen first) and lists the
+    other's source in also_on."""
     ordered = sorted(events, key=lambda e: (e.start_dt, e.source, e.id))
     kept: list[Event] = []
     for ev in ordered:
         match_idx = None
-        # kept is sorted by start; only look back within the tolerance window
+        # kept is sorted by start; only look back a day
         for i in range(len(kept) - 1, -1, -1):
-            if ev.start_dt - kept[i].start_dt > START_TOLERANCE:
+            if ev.start_dt - kept[i].start_dt > LOOKBACK:
                 break
             if is_duplicate(kept[i], ev):
                 match_idx = i
@@ -60,7 +71,7 @@ def dedupe(events: list[Event]) -> list[Event]:
             kept.append(ev)
             continue
         current = kept[match_idx]
-        if ev.filled_count() > current.filled_count():
+        if ev.richness() > current.richness():
             kept[match_idx] = _merge(ev, current)
         else:
             _merge(current, ev)

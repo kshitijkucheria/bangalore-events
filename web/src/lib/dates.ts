@@ -56,7 +56,7 @@ export function fmtEventTime(e: EventItem): string {
   const end = e.end ? new Date(e.end) : null;
   if (e.all_day) {
     if (end && dayKey(end) !== dayKey(start)) return `${fmtDate(start)} – ${fmtDate(end)}`;
-    return `${fmtDate(start)} · All day`;
+    return `${fmtDate(start)} · ${e.time_known === false ? "time on event page" : "All day"}`;
   }
   const head = `${fmtDate(start)}, ${fmtTime(start)}`;
   if (!end) return head;
@@ -116,7 +116,8 @@ export function fmtTimeRange(e: EventItem, groupKey: string): string {
   const end = e.end ? new Date(e.end) : null;
   if (dayKey(start) !== groupKey && end) return `Ongoing · until ${fmtDate(end)}`;
   if (e.all_day) {
-    return end && dayKey(end) !== dayKey(start) ? `All day · until ${fmtDate(end)}` : "All day";
+    if (end && dayKey(end) !== dayKey(start)) return `All day · until ${fmtDate(end)}`;
+    return e.time_known === false ? "Time on event page" : "All day";
   }
   if (!end) return fmtTime(start);
   if (dayKey(end) === dayKey(start)) return `${fmtTime(start)} – ${fmtTime(end)}`;

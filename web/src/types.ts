@@ -23,6 +23,8 @@ export interface EventItem {
   start: string; // ISO 8601, +05:30
   end: string | null;
   all_day: boolean;
+  /** false when the source only gave a date for a timed event ("time on event page") */
+  time_known?: boolean;
   venue: string | null;
   address: string | null;
   area: string | null;

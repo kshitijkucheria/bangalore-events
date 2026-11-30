@@ -91,3 +91,47 @@ export function timeAgo(iso: string, now: Date): string {
 }
 
 export const DAY = DAY_MS;
+
+/** Midnight IST for a "YYYY-MM-DD" key. */
+export function dateFromKey(key: string): Date {
+  const [y, m, d] = key.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d) - IST_OFFSET_MS);
+}
+
+export function weekdayShort(d: Date): string {
+  return WEEKDAYS[istParts(d).weekday];
+}
+
+export function weekdayLong(d: Date): string {
+  return WEEKDAYS_LONG[istParts(d).weekday];
+}
+
+export function monthShort(d: Date): string {
+  return MONTHS[istParts(d).month];
+}
+
+/** Time part for a card inside a day group: "7:00 PM – 9:00 PM", "All day", "Until Sun 6 Dec". */
+export function fmtTimeRange(e: EventItem, groupKey: string): string {
+  const start = new Date(e.start);
+  const end = e.end ? new Date(e.end) : null;
+  if (dayKey(start) !== groupKey && end) return `Ongoing · until ${fmtDate(end)}`;
+  if (e.all_day) {
+    return end && dayKey(end) !== dayKey(start) ? `All day · until ${fmtDate(end)}` : "All day";
+  }
+  if (!end) return fmtTime(start);
+  if (dayKey(end) === dayKey(start)) return `${fmtTime(start)} – ${fmtTime(end)}`;
+  return `${fmtTime(start)} – ${fmtDate(end)}, ${fmtTime(end)}`;
+}
+
+/** "Happening now", "in 45 min", "in 5h 20m", "tomorrow", "in 3 days" */
+export function fmtCountdown(e: EventItem, now: Date): string {
+  const start = new Date(e.start);
+  if (start <= now && effectiveEnd(e) > now) return "Happening now";
+  const mins = Math.round((start.getTime() - now.getTime()) / 60_000);
+  if (mins < 60) return `in ${Math.max(1, mins)} min`;
+  if (mins < 12 * 60) return `in ${Math.floor(mins / 60)}h ${mins % 60}m`;
+  const days = Math.round((startOfIstDay(start).getTime() - startOfIstDay(now).getTime()) / DAY_MS);
+  if (days <= 0) return `today, ${fmtTime(start)}`;
+  if (days === 1) return `tomorrow, ${fmtTime(start)}`;
+  return `in ${days} days`;
+}

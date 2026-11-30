@@ -46,29 +46,6 @@
     "fetched_at": "2026-11-30T10:56:53+05:30"
   },
   {
-    "id": "3afd219c4017036b",
-    "title": "Bengaluru’s Hottest Jhol Momo Fest",
-    "description": "",
-    "start": "2026-11-30T12:00:00+05:30",
-    "end": "2026-11-30T23:59:00+05:30",
-    "all_day": false,
-    "time_known": true,
-    "venue": "Helen & Lorena's Place  | Sarjapur Road, Bangalore",
-    "address": "Bangalore",
-    "area": "Sarjapur Road",
-    "lat": 12.8978,
-    "lon": 77.7171,
-    "is_online": false,
-    "category": "food",
-    "price": "₹25",
-    "is_free": false,
-    "url": "https://www.district.in/events/bengalurus-hottest-jhol-momo-fest-nov5-2026-buy-tickets",
-    "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6GK9HFR6D5QP22KYPZRNBHM.png",
-    "source": "district",
-    "also_on": [],
-    "fetched_at": "2026-11-30T10:56:53+05:30"
-  },
-  {
     "id": "99af28db71bca219",
     "title": "Nusa’s London Winterland",
     "description": "",
@@ -360,14 +337,14 @@
     "lat": 12.971599,
     "lon": 77.594566,
     "is_online": false,
-    "category": "music",
+    "category": "other",
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/b-town-bollywood-fashion-fridays-futuristic/3900030140255455",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9lZjIxYTQ4MC01ZjVlLTExZjEtYWY2MC0wNTdmM2ZhYjllMDYtcmltZy13MTIwMC1oNjAwLWRjMTgxOTJmLWdtaXIuanBnP3Y9MTc4MDQ5OTY3Nw.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-11-30T10:56:53+05:30"
+    "fetched_at": "2026-12-01T00:31:04+05:30"
   },
   {
     "id": "826464b668456e2d",
@@ -715,29 +692,6 @@
     "fetched_at": "2026-11-30T10:56:53+05:30"
   },
   {
-    "id": "7eb1f2e205cfc086",
-    "title": "💜AI-SEC COMMUNITY December Summit | Bangalore Chapter 2026",
-    "description": "",
-    "start": "2026-12-05T00:00:00+05:30",
-    "end": "2026-12-05T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "Flipkart Internet PVT Ltd (ETV Campus)",
-    "address": "Flipkart Internet PVT Ltd (ETV Campus), Bengaluru, KA",
-    "area": null,
-    "lat": 12.926808,
-    "lon": 77.691696,
-    "is_online": false,
-    "category": "community",
-    "price": null,
-    "is_free": null,
-    "url": "https://allevents.in/bengaluru/ai-sec-community-december-summit-bangalore-chapter-2026/4700031093958047",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZmU0ZTA1MzAtZTVlYS0xMWYxLWI4YTAtNjVlZmNjMDg5Zjk4LXJpbWctdzEwODAtaDEwODAtZGMxODA4MjgtZ21pci5qcGc_dj0xNzk1MjkzMjg3.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-11-30T10:56:53+05:30"
-  },
-  {
     "id": "4b8091f200e54cb6",
     "title": "6th Green Literature Festival",
     "description": "",
@@ -786,7 +740,7 @@
   {
     "id": "f0661935598f032a",
     "title": "Ship an AI Product in 3 Hours - Bengaluru Edition",
-    "description": "Ship an AI Product in 3 Hours - Bengaluru Edition 🚀\n🗓️ December 5 (Saturday) | 🕚 11:00 AM - 2:00 PM\nWhat if you could go from an idea to a working AI-powered product in just 3 hours?\nJoin us for an in-person, hands-on building sprint in Bengaluru, where you'll turn your ideas into functional AI products using AI-powered tools. From brainstorming and prototyping to building and shipping, experience the entire product-building journey in one focused sprint.\nWhether you're an Airtribe learner…",
+    "description": "Ship an AI Product in 3 Hours: Bengaluru Edition 🚀\n🗓️ December 5 (Saturday) | 🕚 11:00 AM – 3:00 PM\nOne idea. Three hours. A working AI product you demo at the end.\nThis is an in-person build sprint in Bengaluru for builders who want to stop overthinking ideas and start shipping. The clock starts at 11:00 AM. By 3:00 PM, you'll have taken an idea through brainstorming, prototyping, building and shipping with AI-powered tools, and you'll demo what you built to the room.\nThere are no slides and no…",
     "start": "2026-12-05T11:00:00+05:30",
     "end": "2026-12-05T15:00:00+05:30",
     "all_day": false,
@@ -804,7 +758,7 @@
     "image": null,
     "source": "luma-bengaluru",
     "also_on": [],
-    "fetched_at": "2026-11-30T18:38:55+05:30"
+    "fetched_at": "2026-12-01T00:31:04+05:30"
   },
   {
     "id": "92a3b1e5fae3ecc8",
@@ -1662,6 +1616,29 @@
     "fetched_at": "2026-11-30T10:56:53+05:30"
   },
   {
+    "id": "2704cd638314605f",
+    "title": "World Healthcare Expo & Summit 2026",
+    "description": "",
+    "start": "2026-12-10T00:00:00+05:30",
+    "end": "2026-12-13T23:59:59+05:30",
+    "all_day": true,
+    "time_known": false,
+    "venue": "BIEC Bangalore International Exhibition Centre Metro Station",
+    "address": "3F4F+X49, Madavara, Karnataka 562162, India, Bangalore, KA",
+    "area": null,
+    "lat": 13.057403,
+    "lon": 77.472862,
+    "is_online": false,
+    "category": "other",
+    "price": null,
+    "is_free": null,
+    "url": "https://allevents.in/bangalore/world-healthcare-expo-and-summit-2026-tickets/80003484000381",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2OTE4MjFjZGUwNzA5LmpwZw.avif",
+    "source": "allevents",
+    "also_on": [],
+    "fetched_at": "2026-12-01T00:31:04+05:30"
+  },
+  {
     "id": "7203262b385ff0d2",
     "title": "India Trade Awards 2026",
     "description": "",
@@ -2185,10 +2162,10 @@
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/the-duo-ft-swati-sachdeva-and-gurleen-pannu/3900031057277400",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvM2MyNDRiODAtZTc0NC0xMWYxLWIzMDgtZTc1NWZlODg0MzExLXJpbWctdzEyMDAtaDYwMC1kY2U4Mzg3OC1nbWlyLmpwZz92PTE3OTU0NDE1Njc.avif",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9hYjllNTc3MC1lY2RiLTExZjEtOTdmYy00Nzc2NWZlNGMxNWItcmltZy13MTIwMC1oNjAwLWRjZTgzODc4LWdtaXIuanBnP3Y9MTc5NjA1NjM2NA.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-11-30T10:56:53+05:30"
+    "fetched_at": "2026-12-01T00:31:04+05:30"
   },
   {
     "id": "89fa25d69bade7d5",
@@ -2381,7 +2358,7 @@
     "title": "Kaifi Aur Main - Bengaluru Theatre Festival",
     "description": "",
     "start": "2026-12-18T00:00:00+05:30",
-    "end": "2026-12-18T23:59:59+05:30",
+    "end": "2026-12-20T23:59:59+05:30",
     "all_day": true,
     "time_known": false,
     "venue": "Prestige Centre for Performing Arts: Bengaluru",
@@ -2397,7 +2374,7 @@
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy83YzZhZGFmMC1lYTEwLTExZjEtYTljMS05MzZkNzg1MjA5ZDMtcmltZy13MTIwMC1oNjAwLWRjZjhmOGY4LWdtaXIuanBnP3Y9MTc5NTc0OTE5NQ.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-11-30T10:56:53+05:30"
+    "fetched_at": "2026-12-01T00:31:04+05:30"
   },
   {
     "id": "43394e93cee45d4c",
@@ -2900,10 +2877,10 @@
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/standing-up-by-kunal-kamra-last-few-shows/3900031057283143",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8xYmMwMGYwMC1lNzQ0LTExZjEtYjMwOC1lNzU1ZmU4ODQzMTEtcmltZy13MTIwMC1oNjAwLWRjYThhOGE4LWdtaXIuanBnP3Y9MTc5NTQ0MTUxMw.avif",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy85MzUyNTRkMC1lY2RkLTExZjEtOTdmYy00Nzc2NWZlNGMxNWItcmltZy13MTIwMC1oNjAwLWRjYThhOGE4LWdtaXIuanBnP3Y9MTc5NjA1NzE4Mg.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-11-30T10:56:53+05:30"
+    "fetched_at": "2026-12-01T00:31:04+05:30"
   },
   {
     "id": "130503ed9d751087",
@@ -3065,6 +3042,29 @@
     "source": "district",
     "also_on": [],
     "fetched_at": "2026-11-30T10:56:53+05:30"
+  },
+  {
+    "id": "ee83608612685ebf",
+    "title": "Anime Multiverse : Cosplay Edition Season 2",
+    "description": "",
+    "start": "2027-01-16T00:00:00+05:30",
+    "end": "2027-01-16T23:59:59+05:30",
+    "all_day": true,
+    "time_known": false,
+    "venue": "Venue To Be Announced: Bengaluru",
+    "address": "Bengaluru, Karnataka India, Bangalore, KA",
+    "area": null,
+    "lat": 12.962895,
+    "lon": 77.577538,
+    "is_online": false,
+    "category": "music",
+    "price": null,
+    "is_free": null,
+    "url": "https://allevents.in/bangalore/anime-multiverse-cosplay-edition-season-2/3900030148336633",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9iZmExOTc5MC01YTgzLTExZjEtYjU1Mi04ZDlhMTUyODQ5MjgtcmltZy13MTIwMC1oNjAwLWRjOTIyMDIxLWdtaXIuanBnP3Y9MTc3OTk2NTczMw.avif",
+    "source": "allevents",
+    "also_on": [],
+    "fetched_at": "2026-12-01T00:31:04+05:30"
   },
   {
     "id": "82bf71bf863ea940",

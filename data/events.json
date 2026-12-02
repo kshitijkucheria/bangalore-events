@@ -94,29 +94,6 @@
     "fetched_at": "2026-11-30T10:56:53+05:30"
   },
   {
-    "id": "158acb8d6135dd90",
-    "title": "Fluctuations are all you need",
-    "description": "Predicting how living systems, from cells to ecosystems, respond to perturbations is a central goal of modern quantitative biology.\nThis is made especially challenging due to the fact that biological systems are extremely non-linear, high-dimensional and importantly, out of equilibrium.\nThis realisation has led many to turn towards developing black-box deep learning approaches to make these predictions from large datasets.\nHe will show that, in contrast, a rather simple framework based on…",
-    "start": "2026-12-02T18:30:00+05:30",
-    "end": "2026-12-02T19:30:00+05:30",
-    "all_day": false,
-    "time_known": true,
-    "venue": null,
-    "address": null,
-    "area": null,
-    "lat": 12.979774810658848,
-    "lon": 77.63894396651835,
-    "is_online": false,
-    "category": "other",
-    "price": null,
-    "is_free": null,
-    "url": "https://luma.com/kn73vknv",
-    "image": null,
-    "source": "luma-bengaluru",
-    "also_on": [],
-    "fetched_at": "2026-11-30T06:34:31+05:30"
-  },
-  {
     "id": "9170abbe8c9fe0bf",
     "title": "2am VC Pitch Night — Bengaluru",
     "description": "Come pitch your startup to the 2am VC team.\nWe're bringing Pitch Night back to Bengaluru. One evening in Indiranagar with founders who are building ambitious things, and investors who'll actually engage with what you're building.\nWhat to expect\nPitch the 2am VC team, in person\nCandid feedback on your startup, your pitch and your fundraising approach\nHelp sharpening your pitch\nA room full of hungry, high-energy founders\nWho should apply\nFounders building ambitious businesses who are ready to be…",
@@ -299,29 +276,6 @@
     "source": "allevents",
     "also_on": [],
     "fetched_at": "2026-11-30T10:56:53+05:30"
-  },
-  {
-    "id": "079460d55d3ca3c3",
-    "title": "Strangers Friday with Queens",
-    "description": "",
-    "start": "2026-12-04T00:00:00+05:30",
-    "end": "2026-12-05T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "Queen - The Club",
-    "address": "105, 1st A cross Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India, Bangalore, KA",
-    "area": "Koramangala",
-    "lat": 12.934518,
-    "lon": 77.616249,
-    "is_online": false,
-    "category": "other",
-    "price": "₹50 onwards",
-    "is_free": false,
-    "url": "https://allevents.in/bangalore/strangers-friday-with-queens-tickets/80003087408708",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjBmMjM5NmE4ZGYxLmpwZw.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-02T07:21:23+05:30"
   },
   {
     "id": "901ca51866db6386",
@@ -739,7 +693,7 @@
   },
   {
     "id": "ea8c7257b8114428",
-    "title": "Design School S9: From tabooto to trust | Building the Happy Periods App",
+    "title": "Design School S9: From taboo to trust | Building the Happy Periods App",
     "description": "periods are one of the most universal experiences, and one of the most under-designed. mansi dave, group product designer at dp world, has spent the last few years building happy periods - a product trying to turn silence and shame around periods into something closer to trust. this talk is the real story: not a polished case study, but how the idea actually came about, what the journey from 0 to 1 has looked like, and how the experience was designed across two very different spaces, in-school…",
     "start": "2026-12-05T11:30:00+05:30",
     "end": "2026-12-05T13:00:00+05:30",
@@ -758,7 +712,7 @@
     "image": null,
     "source": "luma-bengaluru",
     "also_on": [],
-    "fetched_at": "2026-12-02T01:24:37+05:30"
+    "fetched_at": "2026-12-02T19:32:55+05:30"
   },
   {
     "id": "8171ed93018683a5",
@@ -828,29 +782,6 @@
     "source": "luma-bengaluru",
     "also_on": [],
     "fetched_at": "2026-12-02T07:21:23+05:30"
-  },
-  {
-    "id": "b0b3c43d918e2933",
-    "title": "Build Your First AI Agent: Hands-on Workshop for Beginners (HSR Layout)",
-    "description": "Curious about AI agents but not sure where to start? This 2-hour workshop is for people who are still figuring it out. You don't need any coding experience. You'll leave with a working agent you built yourself and a clear idea of what to learn next.\nWhat you'll learn\nWhat an AI agent actually is, and how it differs from a chatbot\nThe core building blocks: the model, instructions, tools, and memory\nHow agents connect to real apps like Gmail, Sheets, and Calendar\nLive build: a simple agent that…",
-    "start": "2026-12-05T14:00:00+05:30",
-    "end": "2026-12-05T16:00:00+05:30",
-    "all_day": false,
-    "time_known": true,
-    "venue": null,
-    "address": null,
-    "area": null,
-    "lat": 12.912698282717917,
-    "lon": 77.64933405928083,
-    "is_online": false,
-    "category": "workshop",
-    "price": null,
-    "is_free": null,
-    "url": "https://luma.com/u0pyhl35",
-    "image": null,
-    "source": "luma-bengaluru",
-    "also_on": [],
-    "fetched_at": "2026-11-30T00:15:55+05:30"
   },
   {
     "id": "565e1e94a924f06a",
@@ -1997,14 +1928,14 @@
     "lat": 12.9087,
     "lon": 77.381203,
     "is_online": false,
-    "category": "other",
+    "category": "music",
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/thaikkudam-bridge-in-christmas-market-at-ranch/3900031065173103",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9mYWYyOWM5MC1lZGVhLTExZjEtOTYyOC0xZDM1N2ViNjgxOTgtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NjE3Mjg5MQ.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-02T13:47:40+05:30"
+    "fetched_at": "2026-12-02T19:32:55+05:30"
   },
   {
     "id": "2a70415d155b5225",
@@ -2509,7 +2440,9 @@
     "url": "https://www.district.in/events/world-tennis-league-season-5-buy-tickets",
     "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M73M9BJ55E25SATD8J7VYK9Z.jpeg",
     "source": "district",
-    "also_on": [],
+    "also_on": [
+      "allevents"
+    ],
     "fetched_at": "2026-12-02T13:47:40+05:30"
   },
   {
@@ -3198,29 +3131,6 @@
     "is_free": false,
     "url": "https://allevents.in/bangalore/new-year-party-las-vegas-2027/80003671938701",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YWJmYTU0OWU2ZTZkLmpwZw.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-02T13:47:40+05:30"
-  },
-  {
-    "id": "1afdbb07ff051ae5",
-    "title": "New Year Party VELEVTE 2027",
-    "description": "",
-    "start": "2026-12-31T00:00:00+05:30",
-    "end": "2027-01-01T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "Taj MG Road, Bengaluru",
-    "address": "Bank of Baroda, Mahatma Gandhi Rd, Yellappa Garden, Yellappa Chetty Layout, Sivanchetti Gardens, Bengaluru, Karnataka 560001, India, Bangalore, KA",
-    "area": "MG Road",
-    "lat": 12.973307,
-    "lon": 77.619858,
-    "is_online": false,
-    "category": "music",
-    "price": "₹7,999 onwards",
-    "is_free": false,
-    "url": "https://allevents.in/bangalore/new-year-party-velevte-2027/80001589044961",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YWUzOGMyMTkyNzgzLmpwZw.avif",
     "source": "allevents",
     "also_on": [],
     "fetched_at": "2026-12-02T13:47:40+05:30"

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-05T06:44:44+05:30",
-  "total_events": 157,
+  "generated_at": "2026-12-05T12:33:27+05:30",
+  "total_events": 156,
   "sources": {
     "allevents": {
       "status": "ok",
-      "count": 54,
-      "last_success": "2026-12-05T06:44:44+05:30",
+      "count": 53,
+      "last_success": "2026-12-05T12:33:27+05:30",
       "error": null
     },
     "district": {
-      "status": "ok",
-      "count": 86,
+      "status": "failed",
+      "count": 85,
       "last_success": "2026-12-05T06:44:44+05:30",
-      "error": null
+      "error": "RuntimeError: all pages failed: https://www.district.in/events/music-in-bengaluru-book-tickets: https://www.district.in/robots.txt returned 403; https://www.district.in/events/nightlife-in-bengaluru-book-tickets: https://www.district.in/robots.txt returned 403; https://www.district"
     },
     "luma-bengaluru": {
       "status": "ok",
       "count": 20,
-      "last_success": "2026-12-05T06:44:44+05:30",
+      "last_success": "2026-12-05T12:33:27+05:30",
       "error": null
     }
   }

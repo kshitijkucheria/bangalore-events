@@ -1786,14 +1786,14 @@
     "lat": 12.9152,
     "lon": 77.666298,
     "is_online": false,
-    "category": "other",
+    "category": "music",
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/slick-presents-marsh-at-dnd-bangalore/3900031183212428",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9jMTM3NGUyMC1lZDgwLTExZjEtOTdmYy00Nzc2NWZlNGMxNWItcmltZy13MTIwMC1oNjAwLWRjMDgyODU4LWdtaXIuanBnP3Y9MTc5NjEyNzI2Nw.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-03T07:39:31+05:30"
+    "fetched_at": "2026-12-07T13:00:57+05:30"
   },
   {
     "id": "a78d640c212f4eca",
@@ -2670,29 +2670,6 @@
     "fetched_at": "2026-12-06T06:29:27+05:30"
   },
   {
-    "id": "960f18eb36dee55b",
-    "title": "AURA New Year Eve 2027 at Courtyard By Marriott",
-    "description": "",
-    "start": "2026-12-31T00:00:00+05:30",
-    "end": "2026-12-31T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "Courtyard by Marriott: Outer Ring Road, Bengaluru",
-    "address": "Outer Ring Road, Marathahalli, Sarjapur Main Road, Bellandur, Bengaluru, Karnataka 560103, India, Bangalore, KA",
-    "area": "Marathahalli",
-    "lat": 12.9281,
-    "lon": 77.682503,
-    "is_online": false,
-    "category": "other",
-    "price": null,
-    "is_free": null,
-    "url": "https://allevents.in/bangalore/aura-new-year-eve-2027-at-courtyard-by-marriott/3900031091122754",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9jNDIzYTNmMC1mMDg2LTExZjEtOGY2OC0yNWIzNmVlNDY3MDQtcmltZy13MTIwMC1oNjAwLWRjMDgxODA4LWdtaXIuanBnP3Y9MTc5NjQ1OTcwMw.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-07T06:30:48+05:30"
-  },
-  {
     "id": "885f429cdfa124a1",
     "title": "Biggest Open Air New Year Party 2027 - EUPHORIA",
     "description": "",
@@ -2729,14 +2706,14 @@
     "lat": 12.941,
     "lon": 77.530602,
     "is_online": false,
-    "category": "music",
+    "category": "other",
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/new-year-unlimited-31/3900031131565722",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8yNTgyNWUyMC1lZTkzLTExZjEtOGY2OC0yNWIzNmVlNDY3MDQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NjI0NTExOA.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-07T06:30:48+05:30"
+    "fetched_at": "2026-12-07T13:00:57+05:30"
   },
   {
     "id": "9d554f4940590936",
@@ -2827,7 +2804,9 @@
     "url": "https://www.district.in/events/disco-deewane-nye-2027-dec31-2026-buy-tickets",
     "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M72CYVN7HJKBB2W9EY71WKD0.jpg",
     "source": "district",
-    "also_on": [],
+    "also_on": [
+      "allevents"
+    ],
     "fetched_at": "2026-12-07T06:30:48+05:30"
   },
   {

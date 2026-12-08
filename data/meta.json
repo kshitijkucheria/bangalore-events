@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T18:42:09+05:30",
-  "total_events": 144,
+  "generated_at": "2026-12-09T00:27:17+05:30",
+  "total_events": 146,
   "sources": {
     "allevents": {
       "status": "ok",
-      "count": 52,
-      "last_success": "2026-12-08T18:42:09+05:30",
+      "count": 51,
+      "last_success": "2026-12-09T00:27:17+05:30",
       "error": null
     },
     "district": {
@@ -16,8 +16,8 @@
     },
     "luma-bengaluru": {
       "status": "ok",
-      "count": 18,
-      "last_success": "2026-12-08T18:42:09+05:30",
+      "count": 19,
+      "last_success": "2026-12-09T00:27:17+05:30",
       "error": null
     }
   }

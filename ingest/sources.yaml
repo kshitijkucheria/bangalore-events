@@ -23,11 +23,29 @@ sources:
   # --- Luma community calendars --------------------------------------------------
   # On a calendar's Luma page: "Subscribe" -> "Add iCal Subscription", copy the URL.
   # Copy this block once per calendar; give each a unique name.
+
+  # Lossfunk (AI research lab, Indiranagar): talks and mixers. Addresses are hidden
+  # until you register, but the feed carries map coordinates.
+  - name: luma-lossfunk
+    type: ical
+    enabled: true
+    bangalore_specific: true
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-PCTbemcMtu6Xnk4"
+
   # - name: luma-some-community
   #   type: ical
   #   enabled: true
   #   bangalore_specific: false   # true only if the calendar is Bangalore-only
   #   url: "https://api.luma.com/ics/get?entity=calendar&id=cal-XXXX"
+
+  # --- Venue calendars --------------------------------------------------------------
+  # Bangalore International Centre (Domlur): talks, music, theatre, film. WordPress
+  # "The Events Calendar" export; robots.txt allows it (checked 2026-12-09).
+  - name: bic
+    type: ical
+    enabled: true
+    bangalore_specific: true
+    url: "https://bangaloreinternationalcentre.org/events/?ical=1"
 
   # --- Listing pages with schema.org/Event JSON-LD ---------------------------------
   # Both checked on 2026-11-30: robots.txt allows these pages and they publish
@@ -64,3 +82,10 @@ sources:
   # Not added (checked 2026-11-30):
   # - Hasgeek https://hasgeek.github.io/events/api/all.json is empty (no events at all).
   # - Ticket Fairy has a free public API, but 0 upcoming Bangalore events (2 in all of India).
+  # Not added (checked 2026-12-09):
+  # - Meetup city search (/find/): blocked by robots.txt. Per-group iCal feeds
+  #   (meetup.com/<group>/events/ical/) are allowed and work with type: ical.
+  # - GDG Bangalore (gdg.community.dev): its /api/ is blocked by robots.txt; no JSON-LD.
+  # - HighApe, Townscript, KonfHub, Skillboxes, SortMyScene: no Event JSON-LD or feed.
+  # - Goethe-Institut / Max Mueller Bhavan: returns 403 to bots.
+  # - Ranga Shankara, Jagriti, Atta Galatta, Alliance Francaise, MAP: no feed or JSON-LD.

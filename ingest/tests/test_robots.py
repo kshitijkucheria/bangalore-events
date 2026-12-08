@@ -49,3 +49,22 @@ def test_other_bots_rules_do_not_apply():
 def test_empty_disallow_and_no_rules():
     assert RobotsRules("User-agent: *\nDisallow:\n", UA).allowed("https://a.in/x")
     assert RobotsRules("", UA).allowed("https://a.in/x")
+
+
+def test_repeated_groups_for_same_agent_are_combined():
+    # Meetup-style: `User-agent: *` repeated, each with its own rules (RFC 9309 2.2.1).
+    text = (
+        "User-agent: *\nDisallow: /files/\n\n"
+        "User-agent: *\nDisallow: /*&source=*\nCrawl-delay: 3\n\n"
+        "User-agent: blr-events-bot\nDisallow: /private/\n\n"
+        "User-agent: blr-events-bot\nDisallow: /secret/\n"
+    )
+    star = RobotsRules(text, "otherbot/1.0")
+    assert not star.allowed("https://a.in/files/x")
+    assert not star.allowed("https://a.in/find/?location=in&source=EVENTS")
+    assert star.allowed("https://a.in/find/?location=in")
+    assert star.crawl_delay == 3.0
+    ours = RobotsRules(text, UA)
+    assert not ours.allowed("https://a.in/private/x")
+    assert not ours.allowed("https://a.in/secret/x")
+    assert ours.allowed("https://a.in/files/x")

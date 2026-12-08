@@ -61,16 +61,31 @@ class RobotsRules:
         self.group = self._pick(groups)
 
     def _pick(self, groups: list[_Group]) -> _Group | None:
-        """The group naming our product token most specifically, else the `*` group."""
-        best: tuple[int, _Group] | None = None
-        star: _Group | None = None
+        """The groups naming our product token most specifically, else the `*` groups.
+
+        RFC 9309 2.2.1: several groups matching the same agent are combined into one
+        (sites like Meetup repeat `User-agent: *` many times).
+        """
+        best_len = 0
+        named: list[_Group] = []
+        star: list[_Group] = []
         for g in groups:
-            for agent in g.agents:
-                if agent == "*":
-                    star = star or g
-                elif agent and agent in self.token and (best is None or len(agent) > best[0]):
-                    best = (len(agent), g)
-        return best[1] if best else star
+            match_len = max((len(a) for a in g.agents if a and a != "*" and a in self.token), default=0)
+            if match_len > best_len:
+                best_len, named = match_len, [g]
+            elif match_len and match_len == best_len:
+                named.append(g)
+            if "*" in g.agents:
+                star.append(g)
+        chosen = named or star
+        if not chosen:
+            return None
+        merged = _Group(agents=[a for g in chosen for a in g.agents])
+        for g in chosen:
+            merged.rules.extend(g.rules)
+            if g.crawl_delay is not None:
+                merged.crawl_delay = max(merged.crawl_delay or 0.0, g.crawl_delay)
+        return merged
 
     @property
     def crawl_delay(self) -> float | None:

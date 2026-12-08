@@ -138,29 +138,6 @@
     "fetched_at": "2026-12-04T01:21:13+05:30"
   },
   {
-    "id": "dd72ede26936600f",
-    "title": "Auto EV Bharat 2026",
-    "description": "",
-    "start": "2026-12-09T00:00:00+05:30",
-    "end": "2026-12-11T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "KTPO Convention Centre, Whitefield, Bengaluru, India",
-    "address": "Karnataka Trade Promotion Organization-Entrance 1, 7th B Epip Road, White Field, Bengaluru 560066, India, Bangalore, KA",
-    "area": "Whitefield",
-    "lat": 12.97937,
-    "lon": 77.719803,
-    "is_online": false,
-    "category": "other",
-    "price": null,
-    "is_free": null,
-    "url": "https://allevents.in/bangalore/auto-ev-bharat-2026/200030481996458",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy84OWE3MWNiMzRkODYwMzZkMWY0MDM1MmEwYzYwNDNjNzA2YWVkMjg5ZDYxMzc1OTVhZDBiYjU0NmNkMDQ1N2Y0LXJpbWctdzk2MC1oNTAyLWRjMDgwODE4LWdtaXI_dj0xNzk1ODMyODI2.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-07T18:40:01+05:30"
-  },
-  {
     "id": "c0e5e3d0930f7102",
     "title": "QS Discover & Connect Master's Fair in Bangalore",
     "description": "",
@@ -182,6 +159,29 @@
     "source": "allevents",
     "also_on": [],
     "fetched_at": "2026-11-30T10:56:53+05:30"
+  },
+  {
+    "id": "ba42268e43874c43",
+    "title": "⚡🇮🇳 EXPLORE THE FUTURE OF EV TECHNOLOGY AT AUTO EV BHARAT 2026",
+    "description": "",
+    "start": "2026-12-09T00:00:00+05:30",
+    "end": "2026-12-11T23:59:59+05:30",
+    "all_day": true,
+    "time_known": false,
+    "venue": "KTPO, Whitefield, Bengaluru",
+    "address": "Bengaluru, India, Bangalore, KA",
+    "area": "Whitefield",
+    "lat": 12.979342,
+    "lon": 77.720161,
+    "is_online": false,
+    "category": "other",
+    "price": null,
+    "is_free": null,
+    "url": "https://allevents.in/bangalore/explore-the-future-of-ev-technology-at-auto-ev-bharat-2026/200031066474308",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy85YmY2MGY3YWJmNWVmNDMzOTNhMjE1NjFlNDU4NzY4MTM0NGRiMjQ4NmM3MTQxNmUxZjRkZGExOTQxYzY5MTFkLXJpbWctdzUyNi1oNTI2LWRjZjhmOGY4LWdtaXI_dj0xNzk0OTQ0Mjg4.avif",
+    "source": "allevents",
+    "also_on": [],
+    "fetched_at": "2026-12-08T06:34:10+05:30"
   },
   {
     "id": "3a30376e9fdf640e",
@@ -276,29 +276,6 @@
     "fetched_at": "2026-12-05T06:44:44+05:30"
   },
   {
-    "id": "2704cd638314605f",
-    "title": "World Healthcare Expo & Summit 2026",
-    "description": "",
-    "start": "2026-12-10T00:00:00+05:30",
-    "end": "2026-12-13T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "BIEC Bangalore International Exhibition Centre Metro Station",
-    "address": "3F4F+X49, Madavara, Karnataka 562162, India, Bangalore, KA",
-    "area": null,
-    "lat": 13.057403,
-    "lon": 77.472862,
-    "is_online": false,
-    "category": "other",
-    "price": null,
-    "is_free": null,
-    "url": "https://allevents.in/bangalore/world-healthcare-expo-and-summit-2026-tickets/80003484000381",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2OTE4MjFjZGUwNzA5LmpwZw.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-07T18:40:01+05:30"
-  },
-  {
     "id": "7203262b385ff0d2",
     "title": "India Trade Awards 2026",
     "description": "",
@@ -366,29 +343,6 @@
     "source": "allevents",
     "also_on": [],
     "fetched_at": "2026-11-30T10:56:53+05:30"
-  },
-  {
-    "id": "0d2c4baec53098f7",
-    "title": "Models & cabin Crew Friday on Stage at vapour",
-    "description": "",
-    "start": "2026-12-11T00:00:00+05:30",
-    "end": "2026-12-12T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "Vapour, Indiranagar : Bengaluru",
-    "address": "276, 100 Feet Road, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560038, India, Bangalore, KA",
-    "area": "Indiranagar",
-    "lat": 12.9693,
-    "lon": 77.641098,
-    "is_online": false,
-    "category": "other",
-    "price": null,
-    "is_free": null,
-    "url": "https://allevents.in/bangalore/models-and-cabin-crew-friday-on-stage-at-vapour/3900031235731759",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9mMjdiZTQ4MC1mMjA1LTExZjEtOTU3MS0xNzAzOTVjODY3OTEtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NjYyNDI3OA.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-07T18:40:01+05:30"
   },
   {
     "id": "901ca51866db6386",
@@ -1282,10 +1236,10 @@
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/the-duo-ft-swati-sachdeva-and-gurleen-pannu/3900031057277400",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9hYjllNTc3MC1lY2RiLTExZjEtOTdmYy00Nzc2NWZlNGMxNWItcmltZy13MTIwMC1oNjAwLWRjZTgzODc4LWdtaXIuanBnP3Y9MTc5NjA1NjM2NA.avif",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9iNzM0OWNkMC1mMjc1LTExZjEtOTU3MS0xNzAzOTVjODY3OTEtcmltZy13MTIwMC1oNjAwLWRjZTgzODc4LWdtaXIuanBnP3Y9MTc5NjY3MjI4Mg.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-01T00:31:04+05:30"
+    "fetched_at": "2026-12-08T06:34:10+05:30"
   },
   {
     "id": "89fa25d69bade7d5",
@@ -1836,10 +1790,10 @@
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/kannada-play-aadaddella-olithe-100th-and-101st-shows/3900031106498045",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8zMmNmZmUzMC1lY2RmLTExZjEtOTdmYy00Nzc2NWZlNGMxNWItcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NjA1Nzg3OQ.avif",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9lMGU1NTgwMC1mMjc4LTExZjEtOTU3MS0xNzAzOTVjODY3OTEtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NjY3MzY0MA.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-05T06:44:44+05:30"
+    "fetched_at": "2026-12-08T06:34:10+05:30"
   },
   {
     "id": "d1d9fd124495b530",
@@ -2256,6 +2210,29 @@
     "fetched_at": "2026-12-07T06:30:48+05:30"
   },
   {
+    "id": "40366e6478e0c72a",
+    "title": "Abilities India Expo 2026",
+    "description": "",
+    "start": "2026-12-20T00:00:00+05:30",
+    "end": "2026-12-22T23:59:59+05:30",
+    "all_day": true,
+    "time_known": false,
+    "venue": "KTPO Exhibition and Convention Centre, Bangalore, India",
+    "address": "Avadhani Convention Centre, 23/24 1st Cross Road, Banashankari 3rd Stage-Giri Nagar, Banashankari, Bengaluru 560085, India, Bangalore, KA",
+    "area": null,
+    "lat": 12.94052,
+    "lon": 77.547722,
+    "is_online": false,
+    "category": "other",
+    "price": null,
+    "is_free": null,
+    "url": "https://allevents.in/bangalore/abilities-india-expo-2026/200030481996600",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8xOWQ1NzA0ZGVjYTdiNjRjNGEyMTdmY2ZlMDc5MjA5MWI5ZTUzNDNlYjk3MzI2Y2Q3YjNjZjQ5NDYyNmE2OTA3LXJpbWctdzEyMDAtaDYyOC1kYzE4MTg0OC1nbWlyP3Y9MTc5NTk5MTI0MQ.avif",
+    "source": "allevents",
+    "also_on": [],
+    "fetched_at": "2026-12-08T06:34:10+05:30"
+  },
+  {
     "id": "688ba8465d1eb36d",
     "title": "HUMANITAS",
     "description": "",
@@ -2601,6 +2578,29 @@
     "fetched_at": "2026-12-05T06:44:44+05:30"
   },
   {
+    "id": "d6a716e92a8af253",
+    "title": "All Agents Festive: Christmas party for AI People",
+    "description": "The alerts are fixed and the year is shipped. Come celebrate with the failproof ai team in Bengaluru.\nAll Systems: Festive is our Christmas party for people who build with AI agents: cake, and engineering conversations. No talks, no slides.\nWhat to expect\nCake. We cut it at 6:00 pm.\nEngineering conversations. Small tables, real problems: what your agents broke this year, how you caught it, and what you'd build next.\nBring a war story. The strangest thing an agent did to you in 2026. The best…",
+    "start": "2026-12-21T17:00:00+05:30",
+    "end": "2026-12-21T21:00:00+05:30",
+    "all_day": false,
+    "time_known": true,
+    "venue": null,
+    "address": null,
+    "area": null,
+    "lat": 12.918376922002391,
+    "lon": 77.65161116393298,
+    "is_online": false,
+    "category": "tech",
+    "price": null,
+    "is_free": null,
+    "url": "https://luma.com/k7kwpwbb",
+    "image": null,
+    "source": "luma-bengaluru",
+    "also_on": [],
+    "fetched_at": "2026-12-08T06:34:10+05:30"
+  },
+  {
     "id": "1d0f3b41d037968f",
     "title": "The Grand Christmas Table at Lupa",
     "description": "",
@@ -2641,10 +2641,10 @@
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/standing-up-by-kunal-kamra-last-few-shows/3900031057283143",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy85MzUyNTRkMC1lY2RkLTExZjEtOTdmYy00Nzc2NWZlNGMxNWItcmltZy13MTIwMC1oNjAwLWRjYThhOGE4LWdtaXIuanBnP3Y9MTc5NjA1NzE4Mg.avif",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8zOGFhYmU2MC1mMjc3LTExZjEtOTU3MS0xNzAzOTVjODY3OTEtcmltZy13MTIwMC1oNjAwLWRjYThhOGE4LWdtaXIuanBnP3Y9MTc5NjY3MjkyOQ.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-01T00:31:04+05:30"
+    "fetched_at": "2026-12-08T06:34:10+05:30"
   },
   {
     "id": "130503ed9d751087",
@@ -2752,14 +2752,14 @@
     "lat": 12.970937,
     "lon": 77.607224,
     "is_online": false,
-    "category": "music",
+    "category": "other",
     "price": "₹399 onwards",
     "is_free": false,
     "url": "https://allevents.in/bangalore/super-star-south-tickets/80002782924613",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YWY2ZTY3NjdmZTk3LmpwZw.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-07T18:40:01+05:30"
+    "fetched_at": "2026-12-08T06:34:10+05:30"
   },
   {
     "id": "d8aab7ce35008b12",
@@ -2844,37 +2844,14 @@
     "lat": 12.933258,
     "lon": 77.613792,
     "is_online": false,
-    "category": "other",
+    "category": "music",
     "price": "₹100 onwards",
     "is_free": false,
     "url": "https://allevents.in/bangalore/kollywood-takeover-new-years-eve-2027-tickets/80008958320857",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjA2YWExYTNlNDM3LmpwZw.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-07T18:40:01+05:30"
-  },
-  {
-    "id": "5dcdfc1f23d3c9ea",
-    "title": "New Year Party LAS VEGAS 2027",
-    "description": "",
-    "start": "2026-12-31T00:00:00+05:30",
-    "end": "2027-01-01T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "Taj Yeshwantpur, Bengaluru",
-    "address": "2275, Tumkur Rd, Yeshwanthpur Industrial Area, Phase 1, Yeswanthpur, Bengaluru, Karnataka 560022, India, Bangalore, KA",
-    "area": null,
-    "lat": 13.029087,
-    "lon": 77.540764,
-    "is_online": false,
-    "category": "other",
-    "price": "₹50,000 onwards",
-    "is_free": false,
-    "url": "https://allevents.in/bangalore/new-year-party-las-vegas-2027/80003671938701",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YWJmYTU0OWU2ZTZkLmpwZw.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-07T18:40:01+05:30"
+    "fetched_at": "2026-12-08T06:34:10+05:30"
   },
   {
     "id": "a79aa772cd461dc2",
@@ -2965,7 +2942,9 @@
     "url": "https://www.district.in/events/disco-deewane-nye-2027-dec31-2026-buy-tickets",
     "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M72CYVN7HJKBB2W9EY71WKD0.jpg",
     "source": "district",
-    "also_on": [],
+    "also_on": [
+      "allevents"
+    ],
     "fetched_at": "2026-12-07T06:30:48+05:30"
   },
   {

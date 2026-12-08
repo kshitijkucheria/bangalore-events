@@ -80,11 +80,16 @@ CATEGORY_KEYWORDS: dict[str, list[str]] = {
              "cloud", "aws", "data", "hackathon", "buildathon", "web3", "blockchain", "crypto", "open source",
              "api", "software", "engineering", "cybersecurity", "security", "owasp", "devops", "gpu", "tech",
              "android", "ios", "flutter", "product", "design systems"],
+    "games": ["poker", "hold'em", "holdem", "texas hold'em", "chess", "board game", "board games",
+              "boardgame", "boardgames", "game night", "games night", "game nights", "games nights",
+              "mafia", "werewolf", "quiz", "quizzing", "pub quiz", "trivia", "catan", "tabletop", "d&d",
+              "dungeons & dragons", "dungeons and dragons", "carrom", "scrabble", "card games", "speedgaming"],
     "community": ["meetup", "community", "networking", "social", "mixer", "volunteer", "book club",
-                  "board games", "games", "quiz", "women in", "circle", "gathering", "meet-up"],
+                  "women in", "circle", "gathering", "meet-up"],
 }
 
-ACTIVITY_CATEGORIES = ("comedy", "music", "sports", "wellness", "food", "arts", "workshop")
+# Checked against the title first, in this order ("Carnatic Music Quiz" is games).
+ACTIVITY_CATEGORIES = ("games", "comedy", "music", "sports", "wellness", "food", "arts", "workshop")
 
 _CATEGORY_PATTERNS = {
     cat: [re.compile(r"(?<![\w-])" + re.escape(kw) + r"(?![\w-])", re.I) for kw in kws]
@@ -170,6 +175,10 @@ def is_bangalore(event: Event, source_is_bangalore: bool = False) -> bool:
         return True
     if event.is_online and source_is_bangalore:
         return True
+    # No place at all (Meetup iCal feeds omit LOCATION; some Luma events hide it):
+    # trust a Bangalore-only feed, or a title that names the city.
+    if not place and event.lat is None and not event.is_online:
+        return source_is_bangalore or bool(_CITY_RE.search(event.title or ""))
     return False
 
 
@@ -200,6 +209,10 @@ def text_says_online(text: str | None) -> bool:
 # ---------------------------------------------------------------------------
 # Category
 # ---------------------------------------------------------------------------
+
+
+def title_is_games(title: str | None) -> bool:
+    return bool(title) and any(p.search(title) for p in _CATEGORY_PATTERNS["games"])
 
 
 def tag_category(title: str, description: str = "") -> str:
@@ -248,4 +261,7 @@ def normalize_event(event: Event) -> Event:
         event.area = tag_area(event.venue, event.address)
     if event.category not in CATEGORIES or event.category == "other":
         event.category = tag_category(event.title, event.description)
+    elif title_is_games(event.title):
+        # A poker or chess night beats a source's page-level hint (e.g. District "sports").
+        event.category = "games"
     return event

@@ -36,6 +36,16 @@ def test_online_only_passes_for_bangalore_specific_source():
     assert not is_bangalore(online, source_is_bangalore=False)
 
 
+def test_no_location_trusts_bangalore_feed_or_city_in_title():
+    # Meetup iCal feeds carry no LOCATION or GEO at all.
+    assert is_bangalore(ev(title="Python Meetup"), source_is_bangalore=True)
+    assert not is_bangalore(ev(title="Python Meetup"), source_is_bangalore=False)
+    assert is_bangalore(ev(title="Pub Meetup Bengaluru"), source_is_bangalore=False)
+    # a known place elsewhere still loses, even from a Bangalore feed
+    assert not is_bangalore(ev(venue="Social", address="Hauz Khas, New Delhi"), source_is_bangalore=True)
+
+
+
 # --- Area tagging -----------------------------------------------------------
 
 
@@ -96,3 +106,18 @@ def test_window_drops_ended_and_far_future():
     assert not in_window(ev(start="2026-11-27T08:00:00+05:30", end="2026-11-27T09:00:00+05:30"), NOW)
     assert not in_window(ev(start="2026-11-27T07:00:00+05:30"), NOW)  # no end: assume 3h
     assert not in_window(ev(start="2027-02-01T10:00:00+05:30"), NOW)
+
+
+def test_games_category():
+    assert tag_category("Founder Poker Night") == "games"
+    assert tag_category("Chidvilasa: A Karnatik-Music Quiz") == "games"
+    assert tag_category("Board Games Night at Dialogues Cafe") == "games"
+    assert tag_category("Game development meetup") != "games"  # plain "game" is not enough
+
+
+def test_games_title_beats_page_hint():
+    from ingest.normalize import normalize_event
+    chess = ev(title="The Chess Nexus - Curated Chess & Social Experience", category="sports")
+    assert normalize_event(chess).category == "games"
+    run = ev(title="Sunday 5k", category="sports")
+    assert normalize_event(run).category == "sports"

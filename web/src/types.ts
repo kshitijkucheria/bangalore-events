@@ -9,6 +9,7 @@ export const CATEGORIES = [
   "workshop",
   "food",
   "sports",
+  "games",
   "wellness",
   "community",
   "other",

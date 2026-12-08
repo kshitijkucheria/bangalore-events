@@ -60,6 +60,12 @@ export const CATEGORY_META: Record<Category, CategoryMeta> = {
     text: "text-green-600 dark:text-lime-300",
     chip: "bg-lime-100 text-lime-800 dark:bg-lime-400/15 dark:text-lime-200",
   },
+  games: {
+    label: "Games",
+    gradient: "from-red-500 via-red-700 to-zinc-900",
+    text: "text-red-600 dark:text-red-300",
+    chip: "bg-red-100 text-red-800 dark:bg-red-400/15 dark:text-red-200",
+  },
   wellness: {
     label: "Wellness",
     gradient: "from-emerald-400 via-teal-600 to-cyan-700",

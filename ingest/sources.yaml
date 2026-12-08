@@ -9,6 +9,7 @@
 #   start_urls:         listing pages (jsonld); an entry can be {url, category} to hint
 #                       the category of every event on that page
 #   max_pages:          how many start_urls to fetch per run (jsonld, default 3)
+#   category:           (ical) optional category for every event in the feed
 
 user_agent: "blr-events-bot/0.1 (personal, non-commercial event dashboard)"
 
@@ -38,6 +39,55 @@ sources:
   #   bangalore_specific: false   # true only if the calendar is Bangalore-only
   #   url: "https://api.luma.com/ics/get?entity=calendar&id=cal-XXXX"
 
+  # --- Meetup groups ---------------------------------------------------------------
+  # Each group's public iCal feed: https://www.meetup.com/<group>/events/ical/
+  # (robots.txt allows it; this is not the paid Meetup API). One block per group.
+  # These feeds carry no location, so events from a group that is not
+  # bangalore_specific are kept only if the title names Bangalore/Bengaluru.
+  - name: meetup-bangpypers
+    type: ical
+    enabled: true
+    bangalore_specific: true
+    category: tech
+    url: "https://www.meetup.com/bangpypers/events/ical/"
+  - name: meetup-kafka-blr
+    type: ical
+    enabled: true
+    bangalore_specific: true
+    category: tech
+    url: "https://www.meetup.com/bangalore-kafka-data-ai/events/ical/"
+  - name: meetup-dbt-blr
+    type: ical
+    enabled: true
+    bangalore_specific: true
+    category: tech
+    url: "https://www.meetup.com/bangalore-dbt-meetup/events/ical/"
+  - name: meetup-lspe
+    type: ical
+    enabled: true
+    bangalore_specific: true    # "India Forum", but every meetup is in Bangalore
+    category: tech
+    url: "https://www.meetup.com/lspe-in/events/ical/"
+  - name: meetup-azure-sql-blr
+    type: ical
+    enabled: true
+    bangalore_specific: true
+    category: tech
+    url: "https://www.meetup.com/azure-sql-bangalore-user-group-meetup/events/ical/"
+  - name: meetup-webesocial
+    type: ical
+    enabled: true
+    bangalore_specific: false   # also runs Chennai and Hyderabad events (e.g. Pub Meetup Bengaluru)
+    url: "https://www.meetup.com/bangalore-get-togethers/events/ical/"
+  - name: meetup-poker-blr
+    type: ical
+    enabled: true
+    bangalore_specific: true
+    category: games
+    # "Poker Nights - Bangalore" (No-Limit Hold'em). No events scheduled as of
+    # 2026-12-09; new ones show up automatically.
+    url: "https://www.meetup.com/poker-nights-bangalore/events/ical/"
+
   # --- Venue calendars --------------------------------------------------------------
   # Bangalore International Centre (Domlur): talks, music, theatre, film. WordPress
   # "The Events Calendar" export; robots.txt allows it (checked 2026-12-09).
@@ -56,11 +106,15 @@ sources:
   - name: allevents
     type: jsonld
     enabled: true
-    max_pages: 3
+    max_pages: 5
     start_urls:
       - { url: "https://allevents.in/bangalore/music", category: music }
       - { url: "https://allevents.in/bangalore/comedy", category: comedy }
       - "https://allevents.in/bangalore/all"
+      # Poker: these are search pages that also list unrelated nights, so keep
+      # only events that mention poker.
+      - { url: "https://allevents.in/bangalore/poker", category: games, keyword: poker }
+      - { url: "https://allevents.in/bangalore/poker-night", category: games, keyword: poker }
 
   # District (Zomato): exact times, prices, images. One page per category, because
   # the main /events/ page picks its city from the visitor's location.
@@ -89,3 +143,7 @@ sources:
   # - HighApe, Townscript, KonfHub, Skillboxes, SortMyScene: no Event JSON-LD or feed.
   # - Goethe-Institut / Max Mueller Bhavan: returns 403 to bots.
   # - Ranga Shankara, Jagriti, Atta Galatta, Alliance Francaise, MAP: no feed or JSON-LD.
+  # - Poker rooms (Grand Poker Arena, Golden Aces, Kings & Queens, River, The House,
+  #   Royal Flush, ...): members-only clubs that post on Instagram/WhatsApp; no
+  #   feed or Event JSON-LD. District has no poker listings (its search is blocked
+  #   by robots.txt). Luma poker nights are one-offs on personal calendars.

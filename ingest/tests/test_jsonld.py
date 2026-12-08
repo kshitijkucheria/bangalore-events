@@ -117,3 +117,16 @@ def test_source_all_pages_failing_raises():
     f = FakeFetcher({"https://s/1": httpx.ConnectError("down")})
     with pytest.raises(RuntimeError):
         _source(f, ["https://s/1"]).fetch()
+
+
+def test_keyword_keeps_only_matching_events(fixtures):
+    a = (fixtures / "listing_itemlist.html").read_text(encoding="utf-8")
+    f = FakeFetcher({"https://s/search": a})
+    src = _source(f, [{"url": "https://s/search", "category": "games", "keyword": "cleanup"}])
+    evs = src.fetch()
+    assert [e.title for e in evs] == ["Free Community Cleanup"]
+    assert evs[0].category == "games"
+    # a list of words works too
+    f2 = FakeFetcher({"https://s/search": a})
+    src2 = _source(f2, [{"url": "https://s/search", "keyword": ["indie", "arena"]}])
+    assert sorted(e.title for e in src2.fetch()) == ["Big Arena Concert", "Indie Night & Friends | Bengaluru"]

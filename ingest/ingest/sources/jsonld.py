@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import html
 import logging
+import re
 from datetime import date, datetime, time
 from typing import Any, Iterable
 
@@ -44,7 +45,9 @@ class NoStructuredData(Exception):
 
 class JsonLdSource(Source):
     """Config:
-    start_urls: list of URLs, or {url, category} where category is a hint for every event on that page
+    start_urls: list of URLs, or {url, category, keyword} where category is a hint for every
+                event on that page and keyword (a word or list of words) keeps only events whose
+                title or description mentions it
     max_pages:  how many of start_urls to fetch (default 3)
     """
 
@@ -70,9 +73,10 @@ class JsonLdSource(Source):
                 log.warning("%s: no schema.org Event JSON-LD on %s", self.name, url)
                 continue
             found_any = True
+            keep = _keyword_filter(page.get("keyword"))
             for obj in objs:
                 ev = to_event(obj, self.name, self.fetched_at, category_hint=page.get("category"))
-                if ev and ev.url not in events:
+                if ev and keep(ev) and ev.url not in events:
                     events[ev.url] = ev
 
         if not found_any:
@@ -80,6 +84,15 @@ class JsonLdSource(Source):
                 raise RuntimeError("all pages failed: " + "; ".join(errors)[:250])
             raise NoStructuredData("no schema.org Event JSON-LD found on any start URL")
         return list(events.values())
+
+
+def _keyword_filter(keyword: str | list[str] | None):
+    """Search pages (e.g. allevents.in/bangalore/poker) mix in loosely related events."""
+    if not keyword:
+        return lambda ev: True
+    words = [keyword] if isinstance(keyword, str) else list(keyword)
+    pattern = re.compile(r"(?<![\w-])(?:" + "|".join(re.escape(w) for w in words) + r")(?![\w-])", re.I)
+    return lambda ev: bool(pattern.search(ev.title) or pattern.search(ev.description or ""))
 
 
 # ---------------------------------------------------------------------------

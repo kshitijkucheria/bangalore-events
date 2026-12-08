@@ -49,6 +49,10 @@ def _merge(keep: Event, drop: Event) -> Event:
     sources = set(keep.also_on) | set(drop.also_on) | {drop.source}
     sources.discard(keep.source)
     keep.also_on = sorted(sources)
+    # The richer record can still be date-only (AllEvents listings); keep a known time.
+    if not keep.time_known and drop.time_known and not drop.all_day:
+        keep.start, keep.end = drop.start, drop.end
+        keep.all_day, keep.time_known = False, True
     return keep
 
 

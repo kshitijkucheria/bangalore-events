@@ -59,6 +59,18 @@ def test_date_only_listing_merges_into_timed_listing_same_day():
     assert out[0].source == "district" and out[0].also_on == ["allevents"]
 
 
+def test_richer_date_only_record_takes_the_time_from_the_timed_one():
+    dated = ev("a", "allevents", "Founder Poker Night", start="2026-12-11T00:00:00+05:30",
+               end="2026-12-11T23:59:59+05:30", all_day=True, time_known=False, venue="Koramangala",
+               address="Koramangala, Bengaluru", image="https://i", price="Free", description="Cards")
+    timed = ev("l", "luma", "Founder Poker Night", start="2026-12-11T19:00:00+05:30",
+               end="2026-12-11T23:00:00+05:30")
+    out = dedupe([dated, timed])
+    assert len(out) == 1 and out[0].source == "allevents"  # richer record kept
+    assert out[0].start == "2026-12-11T19:00:00+05:30" and out[0].end == "2026-12-11T23:00:00+05:30"
+    assert out[0].time_known and not out[0].all_day
+
+
 def test_date_only_does_not_merge_across_days():
     dated = ev("a", "x", "Python Meetup", start="2026-12-06T00:00:00+05:30", all_day=True, time_known=False)
     timed = ev("b", "y", "Python Meetup", start="2026-12-07T10:00:00+05:30")

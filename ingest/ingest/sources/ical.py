@@ -8,7 +8,7 @@ from datetime import date, datetime, time, timedelta, tzinfo
 
 from icalendar import Calendar
 
-from ..models import Event, make_id
+from ..models import CATEGORIES, Event, make_id
 from ..normalize import (
     IST,
     URL_RE,
@@ -36,7 +36,12 @@ _PLACEHOLDER_LOCATIONS = re.compile(r"^(tba|tbd|to be announced|check event page
 class ICalSource(Source):
     def fetch(self) -> list[Event]:
         resp = self.fetcher.get(self.config["url"])
-        return parse_ical(resp.content, source=self.name, fetched_at=self.fetched_at)
+        events = parse_ical(resp.content, source=self.name, fetched_at=self.fetched_at)
+        hint = self.config.get("category")  # optional: category for every event in the feed
+        if hint in CATEGORIES:
+            for ev in events:
+                ev.category = hint
+        return events
 
 
 def _naive_tz(cal: Calendar) -> tzinfo:

@@ -1,77 +1,77 @@
 {
-  "generated_at": "2026-12-09T18:58:09+05:30",
-  "total_events": 190,
+  "generated_at": "2026-12-10T00:27:20+05:30",
+  "total_events": 191,
   "sources": {
     "allevents": {
       "status": "ok",
-      "count": 55,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "count": 54,
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     },
     "bic": {
       "status": "ok",
-      "count": 19,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "count": 20,
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     },
     "district": {
       "status": "failed",
-      "count": 89,
+      "count": 88,
       "last_success": "2026-12-09T03:17:13+05:30",
       "error": "RuntimeError: all pages failed: https://www.district.in/events/music-in-bengaluru-book-tickets: https://www.district.in/robots.txt returned 403; https://www.district.in/events/nightlife-in-bengaluru-book-tickets: https://www.district.in/robots.txt returned 403; https://www.district"
     },
     "luma-bengaluru": {
       "status": "ok",
-      "count": 21,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "count": 23,
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     },
     "luma-lossfunk": {
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     },
     "meetup-azure-sql-blr": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     },
     "meetup-bangpypers": {
       "status": "ok",
       "count": 2,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     },
     "meetup-dbt-blr": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     },
     "meetup-kafka-blr": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     },
     "meetup-lspe": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     },
     "meetup-poker-blr": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     },
     "meetup-webesocial": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-09T18:58:09+05:30",
+      "last_success": "2026-12-10T00:27:20+05:30",
       "error": null
     }
   }

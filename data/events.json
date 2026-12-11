@@ -174,14 +174,14 @@
     "lat": 12.936228,
     "lon": 77.615707,
     "is_online": false,
-    "category": "other",
+    "category": "music",
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/super-friday-tamil-night-tickets/80006584164121",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi9haS1iYW5uZXJzL2FpX2Jhbm5lcl82YjFhYmM1ODU2NmIyLmpwZw.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-11T13:11:41+05:30"
+    "fetched_at": "2026-12-11T18:57:36+05:30"
   },
   {
     "id": "901ca51866db6386",
@@ -673,7 +673,7 @@
   {
     "id": "86a7126b6eee459e",
     "title": "BangPypers X DataArt Meetup",
-    "description": "BangPypers - Bangalore Python Users Group\n**Venue:** [DataArt Bengaluru](https://www.dataart.com/contact-us/bengaluru)\n**Agenda**:\n1030-1050 : Entry & Networking\n1050-1100 : Intro\n1100-1130 :[ Understanding User Behaviour using Double Machine Learning](https://github.com/bangpypers/meetup-talks/issues/107) \\- Vinoth Loganathan\n1130-1200 : [US presidents get a morning intelligence brief. Business owners never had one](https://github.com/bangpypers/meetup-talks/issues/109) \\- Unni…",
+    "description": "BangPypers - Bangalore Python Users Group\n**Venue:** [DataArt Bengaluru](https://www.dataart.com/contact-us/bengaluru)\n**Agenda**:\n1030-1050 : Entry & Networking\n1050-1100 : Intro\n1100-1130 :[ ](https://github.com/bangpypers/meetup-talks/issues/107)[Extending the Reachy Mini with an arm for getting it to play chess.](https://github.com/bangpypers/meetup-talks/issues/105) \\- Kevin Rohan Vaz\n1130-1200 : [Understanding User Behaviour using Double Machine…",
     "start": "2026-12-12T10:30:00+05:30",
     "end": "2026-12-12T14:30:00+05:30",
     "all_day": false,
@@ -691,7 +691,7 @@
     "image": null,
     "source": "meetup-bangpypers",
     "also_on": [],
-    "fetched_at": "2026-12-09T03:17:13+05:30"
+    "fetched_at": "2026-12-11T18:57:36+05:30"
   },
   {
     "id": "04f9321fcb48e969",
@@ -1470,10 +1470,10 @@
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/kucch-bhi-ho-sakta-hai/3900030977006602",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9hM2Y4MTlhMC1lZjk0LTExZjEtOGY2OC0yNWIzNmVlNDY3MDQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NjM1NTcxMQ.avif",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9iYzJhZDU5MC1mNTNkLTExZjEtYTk3Ny00ZjE2NjkzYzUyYTMtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5Njk3ODA5Mg.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-04T12:42:07+05:30"
+    "fetched_at": "2026-12-11T18:57:36+05:30"
   },
   {
     "id": "aa5e9ecfc39fb6b7",
@@ -1938,7 +1938,7 @@
   {
     "id": "1e35db4fb7c1152e",
     "title": "Between 'No Longer' and 'Not Yet'",
-    "description": "This discussion considers the forces reshaping our world, and the choices that will determine how we live. Based on the book In Dusk or Dawn?, it invites us to think beyond immediate crises and take a more active part in shaping the future. What might India become when yesterday’s certainties no longer hold?\nMoving between technological advances and the stubborn difficulties of everyday life, the book considers what artificial intelligence could mean for livelihoods and learning, and how…",
+    "description": "This discussion considers the forces reshaping our world, and the choices that will determine how we live. Based on the book Dusk or Dawn?, it invites us to think beyond immediate crises and take a more active part in shaping the future. What might India become when yesterday’s certainties no longer hold?\nMoving between technological advances and the stubborn difficulties of everyday life, the book considers what artificial intelligence could mean for livelihoods and learning, and how migration…",
     "start": "2026-12-14T18:30:00+05:30",
     "end": "2026-12-14T20:00:00+05:30",
     "all_day": false,
@@ -1956,7 +1956,7 @@
     "image": "https://bangaloreinternationalcentre.org/wp-content/uploads/2026/12/Thumbnailkirank.jpg",
     "source": "bic",
     "also_on": [],
-    "fetched_at": "2026-12-09T02:56:55+05:30"
+    "fetched_at": "2026-12-11T18:57:36+05:30"
   },
   {
     "id": "009aecabefb46577",
@@ -2766,6 +2766,29 @@
     "fetched_at": "2026-11-30T10:56:53+05:30"
   },
   {
+    "id": "9bfcaf18a0b0cd9a",
+    "title": "ಐವತ್ತು ತುಂಬಿದ ಕರ್ನಾಟಕ ದಲಿತ ಚಳವಳಿ | The Karnataka Dalit Movement Turns 50",
+    "description": "Language: Kannada\nThis evening’s performances mark the 50th anniversary of the Dalit Sangharsha Samiti. Through songs of resistance and storytelling grounded in Dalit women’s experiences, they reflect on the movement’s artistic and political legacies.\nಹೋರಾಟದ ಹಾಡುಗಳು | Songs of Struggle | 75 min\nSongs of struggle have been central to the Dalit movement, sung at meetings and processions, giving voice, dignity, and passion. Composed in response to the lived experiences of oppressed Dalit…",
+    "start": "2026-12-19T17:00:00+05:30",
+    "end": "2026-12-19T19:30:00+05:30",
+    "all_day": false,
+    "time_known": true,
+    "venue": "Bangalore International Centre",
+    "address": "Bangalore International Centre, 7, 4th Main Road, Domlur II Stage, Bangalore, Karnataka, 560071, India",
+    "area": "Domlur",
+    "lat": null,
+    "lon": null,
+    "is_online": false,
+    "category": "arts",
+    "price": null,
+    "is_free": null,
+    "url": "https://bangaloreinternationalcentre.org/event/the-karnataka-dalit-movement-turns-50/",
+    "image": "https://bangaloreinternationalcentre.org/wp-content/uploads/2026/12/Thumbnail_KDMT503.jpg",
+    "source": "bic",
+    "also_on": [],
+    "fetched_at": "2026-12-11T18:57:36+05:30"
+  },
+  {
     "id": "186cf47cc38cffd1",
     "title": "Christmas Open Mic with Rock by the River Band",
     "description": "A Christmas Open Mic with Rock by the River\n'Tis the season for a little Christmas cheer!\nJoin us at Tapas Reading Cafe for a Christmas-themed evening filled with music, poetry, creativity, and a little festive shopping!\nBring your poems or songs and take the stage, or come along to enjoy performances by others.\nWe'll also have a Christmas Flea Market, where you can browse through unique finds, handmade goodies, and little festive treasures.\nThe evening's main performance will be by Rock by the…",
@@ -2925,6 +2948,29 @@
     "source": "district",
     "also_on": [],
     "fetched_at": "2026-12-07T06:30:48+05:30"
+  },
+  {
+    "id": "7579aef66482ae36",
+    "title": "Carols in the City",
+    "description": "It’s beginning to sound a lot like Christmas!\nTwo of the finest choirs in the country, The Bangalore Men and Cappella Bangalore, come together for an evening of festive cheer and choral splendour. Carols in the City offers a traditional Christmas concert with a few gentle twists: beloved classics, new pieces waiting to become favourites, and traditions gathered from places far beyond our own December skies.\nRocking jingle bells, shimmering harmonies, and the unmistakable sparkle of the season…",
+    "start": "2026-12-20T00:00:00+05:30",
+    "end": "2026-12-20T23:59:59+05:30",
+    "all_day": true,
+    "time_known": true,
+    "venue": "Bangalore International Centre",
+    "address": "Bangalore International Centre, 7, 4th Main Road, Domlur II Stage, Bangalore, Karnataka, 560071, India",
+    "area": "Domlur",
+    "lat": null,
+    "lon": null,
+    "is_online": false,
+    "category": "music",
+    "price": null,
+    "is_free": null,
+    "url": "https://bangaloreinternationalcentre.org/event/carols-in-the-city-6/",
+    "image": "https://bangaloreinternationalcentre.org/wp-content/uploads/2026/12/ThumbnailCITC.jpg",
+    "source": "bic",
+    "also_on": [],
+    "fetched_at": "2026-12-11T18:57:36+05:30"
   },
   {
     "id": "688ba8465d1eb36d",
@@ -4169,6 +4215,29 @@
     "source": "district",
     "also_on": [],
     "fetched_at": "2026-12-09T02:56:55+05:30"
+  },
+  {
+    "id": "04acda9727e42950",
+    "title": "Afterlives of Bach: Tracking His Influence Down to the Present Day",
+    "description": "Some fifty years ago, the Argentinian German composer Mauricio Kagel concluded that “although not all musicians believe in God, all believe in Bach”. Well before that, George Bernard Shaw, who had begun his career as a music critic, prophesied that “Bach belongs not to the past, but to the future”.\nKeeping such remarks in mind in this talk, George Michell will explore the ways in which the instrumental and choral works of this great 18th-century German composer came to influence so many later…",
+    "start": "2027-01-05T18:30:00+05:30",
+    "end": "2027-01-05T20:00:00+05:30",
+    "all_day": false,
+    "time_known": true,
+    "venue": "Bangalore International Centre",
+    "address": "Bangalore International Centre, 7, 4th Main Road, Domlur II Stage, Bangalore, Karnataka, 560071, India",
+    "area": "Domlur",
+    "lat": null,
+    "lon": null,
+    "is_online": false,
+    "category": "music",
+    "price": null,
+    "is_free": null,
+    "url": "https://bangaloreinternationalcentre.org/event/afterlives-of-bach-tracking-his-influence-down-to-the-present-day/",
+    "image": "https://bangaloreinternationalcentre.org/wp-content/uploads/2026/12/Thumbnail_AoB1.jpg",
+    "source": "bic",
+    "also_on": [],
+    "fetched_at": "2026-12-11T18:57:36+05:30"
   },
   {
     "id": "47560dbf3098e24b",

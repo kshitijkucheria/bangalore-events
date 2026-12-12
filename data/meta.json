@@ -1,161 +1,161 @@
 {
-  "generated_at": "2026-12-12T18:38:43+05:30",
-  "total_events": 189,
+  "generated_at": "2026-12-13T00:30:45+05:30",
+  "total_events": 164,
   "sources": {
     "allevents": {
       "status": "ok",
-      "count": 56,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "count": 51,
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "bic": {
       "status": "ok",
       "count": 19,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "district": {
       "status": "failed",
-      "count": 87,
+      "count": 75,
       "last_success": "2026-12-12T15:31:08+05:30",
       "error": "RuntimeError: all pages failed: https://www.district.in/events/music-in-bengaluru-book-tickets: https://www.district.in/robots.txt returned 403; https://www.district.in/events/nightlife-in-bengaluru-book-tickets: https://www.district.in/robots.txt returned 403; https://www.district"
     },
     "luma-ai-collective": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-bengaluru": {
       "status": "ok",
-      "count": 15,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "count": 14,
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-bio-ai": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-claude-community": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-codex-community": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-cto-craft": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-gtmxai": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-hackculture": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-latent-space": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-lossfunk": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-magicball": {
       "status": "ok",
-      "count": 5,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "count": 0,
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-n8n": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-openclaw": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-openhour": {
       "status": "ok",
-      "count": 3,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "count": 2,
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-safl": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "luma-v18hub": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "meetup-azure-sql-blr": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "meetup-bangpypers": {
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "meetup-dbt-blr": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "meetup-kafka-blr": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "meetup-lspe": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "meetup-poker-blr": {
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     },
     "meetup-webesocial": {
       "status": "ok",
-      "count": 1,
-      "last_success": "2026-12-12T18:38:43+05:30",
+      "count": 0,
+      "last_success": "2026-12-13T00:30:45+05:30",
       "error": null
     }
   }

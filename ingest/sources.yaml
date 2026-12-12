@@ -33,6 +33,16 @@ sources:
     bangalore_specific: true
     url: "https://api.luma.com/ics/get?entity=calendar&id=cal-PCTbemcMtu6Xnk4"
 
+  # Secure AI Futures Lab (SAFL, Koramangala): AI-safety mixers, paper reading, buildathons.
+  # Also runs Delhi/Singapore and online events, so not bangalore_specific: its
+  # Bangalore events carry map coordinates and pass the distance check.
+  - name: luma-safl
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-RYw9reHZET52UXd"
+
   # - name: luma-some-community
   #   type: ical
   #   enabled: true

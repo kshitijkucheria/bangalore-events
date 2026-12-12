@@ -43,6 +43,90 @@ sources:
     category: tech
     url: "https://api.luma.com/ics/get?entity=calendar&id=cal-RYw9reHZET52UXd"
 
+  # --- Calendars behind luma.com/discover/bengaluru/ai (added 2026-12-12) ----------
+  # That page has no feed of its own, so these are the calendars it lists. None is
+  # marked bangalore_specific: events are kept only if their location or map
+  # coordinates are in Bangalore. Skipped: NeurIPS/NVIDIA GTC side-event calendars
+  # (other cities) and one personal calendar.
+  # Bengaluru groups:
+  - name: luma-magicball        # AI hack hours and the yearly Hack Summit
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-YsGACKB4XWwUMCs"
+  - name: luma-hackculture
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-CMQWQcMDmpsOWDA"
+  - name: luma-cto-craft         # CTO Craft Mixers (several cities)
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-Q8snnVQnOtD44GJ"
+  - name: luma-gtmxai            # go-to-market x AI leadership circles
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-o5zbRMHJZWqBhqj"
+  - name: luma-bio-ai
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-66QZDpBatH15JRT"
+  - name: luma-v18hub
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-2avpwGgNpXOEFkM"
+  - name: luma-openhour          # AI, SaaS & deeptech founders meetups
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-IiTEPteh8YfBSdz"
+  # Global AI communities (featured on that page); only their Bangalore events show:
+  - name: luma-ai-collective
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-E74MDlDKBaeAwXK"
+  - name: luma-claude-community
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-TOpA5LAFfuDeFpu"
+  - name: luma-latent-space
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-mc9ZW5C3TzHDv6L"
+  - name: luma-n8n
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-rKZGvZjZWgFjKWW"
+  - name: luma-codex-community
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-63UOFcweB97l2gc"
+  - name: luma-openclaw
+    type: ical
+    enabled: true
+    bangalore_specific: false
+    category: tech
+    url: "https://api.luma.com/ics/get?entity=calendar&id=cal-iOipAs7mv59Hbuz"
+
   # - name: luma-some-community
   #   type: ical
   #   enabled: true

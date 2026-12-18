@@ -824,10 +824,10 @@
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/vijay-antony-live-in-concert-bangalore/3900031080588501",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9mZDQ2MjBjMC1mNTAxLTExZjEtYTk3Ny00ZjE2NjkzYzUyYTMtcmltZy13MTIwMC1oNjAwLWRjMjgxODA4LWdtaXIuanBnP3Y9MTc5Njk1MjQzMQ.avif",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy84ZTFiZGQwMC1mYWEzLTExZjEtOGU0Yy02MzgzYTJjMzE2NjktcmltZy13MTIwMC1oNjAwLWRjMDgwODE4LWdtaXIuanBnP3Y9MTc5NzU3MTU3OQ.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-11T13:11:41+05:30"
+    "fetched_at": "2026-12-18T18:14:31+05:30"
   },
   {
     "id": "f284e159b5f419e7",
@@ -1058,29 +1058,6 @@
     "source": "luma-bengaluru",
     "also_on": [],
     "fetched_at": "2026-12-16T12:19:55+05:30"
-  },
-  {
-    "id": "33991a5196213dbb",
-    "title": "A Very Merry 3D Christmas",
-    "description": "Hosted by The AI Collective & Women in Product Marketing™",
-    "start": "2026-12-19T14:00:00+05:30",
-    "end": "2026-12-19T17:00:00+05:30",
-    "all_day": false,
-    "time_known": true,
-    "venue": null,
-    "address": null,
-    "area": null,
-    "lat": 12.977129490370142,
-    "lon": 77.64205088667887,
-    "is_online": false,
-    "category": "tech",
-    "price": null,
-    "is_free": null,
-    "url": "https://luma.com/aic-christmas",
-    "image": null,
-    "source": "luma-ai-collective",
-    "also_on": [],
-    "fetched_at": "2026-12-12T15:31:08+05:30"
   },
   {
     "id": "ffd6448feaddd39d",
@@ -2764,6 +2741,29 @@
     "fetched_at": "2026-12-16T12:19:55+05:30"
   },
   {
+    "id": "8de3756008d25d63",
+    "title": "LAST RIDE 2026 AT BLR BREWING CO.ELECTRONIC CITY",
+    "description": "",
+    "start": "2026-12-31T00:00:00+05:30",
+    "end": "2027-01-01T23:59:59+05:30",
+    "all_day": true,
+    "time_known": false,
+    "venue": "BLR Brewing Co, Electronic City: Bengaluru",
+    "address": "84/4, 4th Floor, Neeladri Road, Opposite to Wipro Gate, Karuna Nagar, Electronics City Phase 1, Bengaluru, Karnataka 560100, India, Bangalore, KA",
+    "area": "Electronic City",
+    "lat": 12.8401,
+    "lon": 77.653397,
+    "is_online": false,
+    "category": "other",
+    "price": null,
+    "is_free": null,
+    "url": "https://allevents.in/bangalore/last-ride-2026-at-blr-brewing-coelectronic-city/3900031317178444",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8wMjU5YmY2MC1mYWE1LTExZjEtOGU0Yy02MzgzYTJjMzE2NjktcmltZy13MTIwMC1oNjAwLWRjMDgxODI4LWdtaXIuanBnP3Y9MTc5NzU3MjIwNA.avif",
+    "source": "allevents",
+    "also_on": [],
+    "fetched_at": "2026-12-18T18:14:31+05:30"
+  },
+  {
     "id": "3934f0159fcf96bf",
     "title": "New Year Party 2027",
     "description": "",
@@ -3040,29 +3040,6 @@
     "fetched_at": "2026-12-18T06:18:35+05:30"
   },
   {
-    "id": "768fa16d04a8e76d",
-    "title": "VAPOUR BREWERY SARJAPUR MID NIGHT SKY 2027 NYE",
-    "description": "",
-    "start": "2026-12-31T00:00:00+05:30",
-    "end": "2027-01-01T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "Vapour Pub And Brewery, Sarjapur Road: Bengaluru",
-    "address": "7th Bren Mercury, Sarjapur Main Road, Above Reliance Digital, Kaikondrahalli, Bengaluru, Karnataka 560105, India, Bangalore, KA",
-    "area": "Sarjapur Road",
-    "lat": 12.9143,
-    "lon": 77.677399,
-    "is_online": false,
-    "category": "food",
-    "price": null,
-    "is_free": null,
-    "url": "https://allevents.in/bangalore/vapour-brewery-sarjapur-mid-night-sky-2027-nye/3900031198608531",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy82ZmIyZGY0MC1mYTJhLTExZjEtYjY5ZC1iM2U4ZTE0MzBmMjYtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzUxOTU1OQ.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-18T12:19:58+05:30"
-  },
-  {
     "id": "5815112b999fbca8",
     "title": "The Big Night 2027 - New Year Celebration",
     "description": "",
@@ -3266,10 +3243,10 @@
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/karunesh-talwar-in-and-as-mamooli-mota/3900030976682347",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8xZTY4N2QyMC1mNTAyLTExZjEtYTk3Ny00ZjE2NjkzYzUyYTMtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5Njk1MjQ4Nw.avif",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82YzY5MGIwMC1mYWE0LTExZjEtOGU0Yy02MzgzYTJjMzE2NjktcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzU3MTk1Mg.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-14T06:57:40+05:30"
+    "fetched_at": "2026-12-18T18:14:31+05:30"
   },
   {
     "id": "524ee976dd836baf",
@@ -3434,7 +3411,7 @@
   },
   {
     "id": "24bdfb4d1f7534c6",
-    "title": "SAFL Research Symposium 2027",
+    "title": "SAFL AI Research Symposium 2027",
     "description": "Hosted by Team SAFL",
     "start": "2027-01-16T10:00:00+05:30",
     "end": "2027-01-16T15:00:00+05:30",
@@ -3453,7 +3430,7 @@
     "image": null,
     "source": "luma-safl",
     "also_on": [],
-    "fetched_at": "2026-12-12T18:38:43+05:30"
+    "fetched_at": "2026-12-18T18:14:31+05:30"
   },
   {
     "id": "35b0af4ca210447b",

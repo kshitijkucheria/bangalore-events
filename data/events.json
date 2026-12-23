@@ -575,29 +575,6 @@
     "fetched_at": "2026-12-23T06:20:30+05:30"
   },
   {
-    "id": "112ea1b2bf4152d3",
-    "title": "CHRISTMAS WONDERLAND @ SKADOOSH VARTHUR",
-    "description": "",
-    "start": "2026-12-25T00:00:00+05:30",
-    "end": "2026-12-25T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "Skadoosh - Play and Party Hub: Bengaluru",
-    "address": "Survey no, 302/3b, Varthur - Sarjapur Road, opposite Gunjur Lake, Kachamaranahalli, Gunjur Village, Varthur, Bengaluru, Karnataka 560087, India, Bangalore, KA",
-    "area": "Sarjapur Road",
-    "lat": 12.9147,
-    "lon": 77.738701,
-    "is_online": false,
-    "category": "other",
-    "price": null,
-    "is_free": null,
-    "url": "https://allevents.in/bangalore/christmas-wonderland-skadoosh-varthur/3900031307192122",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8wYTk4N2U3MC1mOTcyLTExZjEtOTY0Ny0wZmE4N2ExZTU0ODQtcmltZy13MTIwMC1oNjAwLWRjZjhmOGU4LWdtaXIuanBnP3Y9MTc5NzQ0MDM2Mg.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-23T06:20:30+05:30"
-  },
-  {
     "id": "8958382bf417c386",
     "title": "ComicCast Society: Live Stand-Up Comedy Evening",
     "description": "",
@@ -920,29 +897,6 @@
     "fetched_at": "2026-12-12T15:31:08+05:30"
   },
   {
-    "id": "bcda21b09a7d1842",
-    "title": "LITJAM Bengaluru (JP Nagar) - A Year End Special Jam",
-    "description": "",
-    "start": "2026-12-27T00:00:00+05:30",
-    "end": "2026-12-27T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "JP Nagar SOCIAL",
-    "address": "7, 33rd Main Rd, KR Layout, JP Nagar Phase 6, J. P. Nagar, Bengaluru, Karnataka 560078, India, Bangalore, KA",
-    "area": "JP Nagar",
-    "lat": 12.906199,
-    "lon": 77.580666,
-    "is_online": false,
-    "category": "music",
-    "price": "₹399 onwards",
-    "is_free": false,
-    "url": "https://allevents.in/bangalore/litjam-bengaluru-jp-nagar-a-year-end-special-jam-tickets/80003515412490",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjJhMjkwOTNkNGE1LmpwZw.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-23T06:20:30+05:30"
-  },
-  {
     "id": "9f83ea1343cf94a6",
     "title": "RAGHU DIXIT CONCERT IN CHRISTMAS MARKET AT RANCH",
     "description": "",
@@ -1014,16 +968,16 @@
   {
     "id": "b39fc2ddb9f378b5",
     "title": "Grok Meetup #Bengaluru",
-    "description": "Grok Meetup #Bengaluru.\nWhat to expect:\nDiscussions on Grok Bot, Grok Build, and AI\nMeet the Builders, Devs, and Creators on 𝕏\nHi-Tea, Swag, Vibe & Networking\nAccess to Bengaluru's exclusive 𝕏 Community\n🎤 Want to speak?\nGot a cool way you use Grok Bot/Build at work or in life? We'd love to have you share with our audience. Reach out to me on 𝕏\nhttps://x.com/TheSuranaverse\n📅 Sunday, 27th December 2026 | ⏰ 5:00 PM to 7:00 PM IST\n📍 Bengaluru (shared upon approval)\nSpots are limited and…",
+    "description": "Grok Meetup #Bengaluru.\nWhat to expect:\nDiscussions on Grok Bot, Grok Build, and AI\nMeet the Builders, Devs, and Creators on 𝕏\nHi-Tea, Swag, Vibe & Networking\nAccess to Bengaluru's exclusive 𝕏 Community\n🎤 Want to speak?\nGot a cool way you use Grok Bot/Build at work or in life? We'd love to have you share with our audience. Reach out to me on 𝕏\nhttps://x.com/TheSuranaverse\n📅 Sunday, 27th December 2026 | ⏰ 5:00 PM to 7:30 PM IST\n📍 Bengaluru (shared upon approval)\nSpots are limited and…",
     "start": "2026-12-27T17:00:00+05:30",
-    "end": "2026-12-27T19:00:00+05:30",
+    "end": "2026-12-27T19:30:00+05:30",
     "all_day": false,
     "time_known": true,
     "venue": null,
     "address": null,
     "area": null,
-    "lat": 12.975749600231786,
-    "lon": 77.60917783581527,
+    "lat": 12.919933564009384,
+    "lon": 77.65309410259493,
     "is_online": false,
     "category": "community",
     "price": null,
@@ -1032,7 +986,7 @@
     "image": null,
     "source": "luma-bengaluru",
     "also_on": [],
-    "fetched_at": "2026-12-23T00:13:24+05:30"
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "ef0922f4b9d4c57b",
@@ -1062,7 +1016,7 @@
     "title": "AURA New Year Eve 2027 at Courtyard By Marriott",
     "description": "",
     "start": "2026-12-31T00:00:00+05:30",
-    "end": "2026-12-31T23:59:59+05:30",
+    "end": "2027-01-01T23:59:59+05:30",
     "all_day": true,
     "time_known": false,
     "venue": "Courtyard by Marriott: Outer Ring Road, Bengaluru",
@@ -1078,14 +1032,14 @@
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8zZThhNzc2MC1mYmNmLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMDgxODA4LWdtaXIuanBnP3Y9MTc5NzcwMDI5NQ.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-20T06:12:12+05:30"
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "885f429cdfa124a1",
     "title": "Biggest Open Air New Year Party 2027 - EUPHORIA",
     "description": "",
     "start": "2026-12-31T00:00:00+05:30",
-    "end": "2026-12-31T23:59:59+05:30",
+    "end": "2027-01-01T23:59:59+05:30",
     "all_day": true,
     "time_known": false,
     "venue": "Publik, Bellandur: Bengaluru",
@@ -1101,7 +1055,7 @@
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80YTk0OWVhMC1mZGMzLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMTgwODE4LWdtaXIuanBnP3Y9MTc5NzkxNTA2Mw.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-22T12:25:27+05:30"
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "c38def555a3819d9",
@@ -1154,7 +1108,7 @@
     "title": "Chapter 27 : The Yard New Year Carnival",
     "description": "",
     "start": "2026-12-31T00:00:00+05:30",
-    "end": "2026-12-31T23:59:59+05:30",
+    "end": "2027-01-01T23:59:59+05:30",
     "all_day": true,
     "time_known": false,
     "venue": "The Yard: Bengaluru",
@@ -1163,14 +1117,14 @@
     "lat": 12.9778,
     "lon": 77.707298,
     "is_online": false,
-    "category": "other",
+    "category": "music",
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/chapter-27-the-yard-new-year-carnival/3900031279118234",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8zMjQzNGVmMC1mYmNmLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzcwMDI3NA.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-23T06:20:30+05:30"
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "b464440fccae3cdd",
@@ -1194,29 +1148,6 @@
     "source": "allevents",
     "also_on": [],
     "fetched_at": "2026-12-23T06:20:30+05:30"
-  },
-  {
-    "id": "036eb048f2eed6f7",
-    "title": "Double Dawn (NYE 2027)",
-    "description": "",
-    "start": "2026-12-31T00:00:00+05:30",
-    "end": "2027-01-01T23:59:59+05:30",
-    "all_day": true,
-    "time_known": false,
-    "venue": "Aqua - The Park Bangalore | The Park, MG Road",
-    "address": "The Park, MG Road, Bangalore, KA",
-    "area": "MG Road",
-    "lat": 12.9739,
-    "lon": 77.619301,
-    "is_online": false,
-    "category": "other",
-    "price": "₹500 onwards",
-    "is_free": false,
-    "url": "https://allevents.in/bangalore/double-dawn-nye-2027/4100031326051241",
-    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9jZDliZjJhMC1mYmMzLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjc1LWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzY5NTM4MQ.avif",
-    "source": "allevents",
-    "also_on": [],
-    "fetched_at": "2026-12-20T06:12:12+05:30"
   },
   {
     "id": "ae62319d6e90bc73",
@@ -1255,21 +1186,21 @@
     "lat": 12.9141,
     "lon": 77.678596,
     "is_online": false,
-    "category": "other",
+    "category": "music",
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/hoot-sarjapur-blr-biggest-out-door-new-year-2027/3900031303424107",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9hNjAwMWI0MC1mOTJmLTExZjEtOTY0Ny0wZmE4N2ExZTU0ODQtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzQxMTg0Ng.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-21T12:43:44+05:30"
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "c6338b3e27000b45",
     "title": "INDIRANAGAR BIGGEST NYE 2027 at VAPOUR",
     "description": "",
     "start": "2026-12-31T00:00:00+05:30",
-    "end": "2026-12-31T23:59:59+05:30",
+    "end": "2027-01-01T23:59:59+05:30",
     "all_day": true,
     "time_known": false,
     "venue": "Vapour Pub And Brewery,  Indiranagar: Bengaluru",
@@ -1285,7 +1216,7 @@
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy84OTYwNWJjMC1mYTJhLTExZjEtYjY5ZC1iM2U4ZTE0MzBmMjYtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzUxOTYwMg.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-20T00:02:24+05:30"
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "69d821f3892e7727",
@@ -1476,7 +1407,7 @@
     "title": "New Year Unlimited 31",
     "description": "",
     "start": "2026-12-31T00:00:00+05:30",
-    "end": "2026-12-31T23:59:59+05:30",
+    "end": "2027-01-01T23:59:59+05:30",
     "all_day": true,
     "time_known": false,
     "venue": "Nandi Link Grounds: Bengaluru",
@@ -1492,7 +1423,7 @@
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8wODdiYTAzMC1mOWU2LTExZjEtYjY5ZC1iM2U4ZTE0MzBmMjYtcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzQ5MDE4MA.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-20T00:02:24+05:30"
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "9d554f4940590936",
@@ -1614,7 +1545,7 @@
     "title": "New Years Eve x Vivanta - Rio Carnival Season 12",
     "description": "",
     "start": "2026-12-31T00:00:00+05:30",
-    "end": "2026-12-31T23:59:59+05:30",
+    "end": "2027-01-01T23:59:59+05:30",
     "all_day": true,
     "time_known": false,
     "venue": "Vivanta By Taj, Whitefield: Bengaluru",
@@ -1630,7 +1561,7 @@
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mMTY5MDM3MC1mZGMyLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMTgwODA4LWdtaXIuanBnP3Y9MTc5NzkxNDkxNA.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-22T12:25:27+05:30"
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "cb82711dbadafe3f",
@@ -1654,6 +1585,29 @@
     "source": "allevents",
     "also_on": [],
     "fetched_at": "2026-12-20T00:02:24+05:30"
+  },
+  {
+    "id": "56a6b79b7e6b6ef3",
+    "title": "NYE 2027 LIVE AT SKYDANCE ARENA",
+    "description": "",
+    "start": "2026-12-31T00:00:00+05:30",
+    "end": "2026-12-31T23:59:59+05:30",
+    "all_day": true,
+    "time_known": false,
+    "venue": "Skydance Arena: Bengaluru",
+    "address": "Passport Office, Mantri Avenue, Next to Koramangala, KHB Games Village, Koramangala, Bengaluru, Karnataka 560047, India, Bangalore, KA",
+    "area": "Koramangala",
+    "lat": 12.9453,
+    "lon": 77.620102,
+    "is_online": false,
+    "category": "other",
+    "price": null,
+    "is_free": null,
+    "url": "https://allevents.in/bangalore/nye-2027-live-at-skydance-arena/3900031274128713",
+    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8xMDU2ZWQxMC1mYjI1LTExZjEtOGU0Yy02MzgzYTJjMzE2NjktcmltZy13MTIwMC1oNjAwLWRjYzhiOGY4LWdtaXIuanBnP3Y9MTc5NzYyNzIwMw.avif",
+    "source": "allevents",
+    "also_on": [],
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "f2ef0b3878dc12e2",
@@ -1830,14 +1784,14 @@
     "lat": 12.992,
     "lon": 77.581802,
     "is_online": false,
-    "category": "music",
+    "category": "other",
     "price": null,
     "is_free": null,
     "url": "https://allevents.in/bangalore/pure-loves-disco-fever-2027-bangalore/3900031279120802",
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9mMTVjMzRmMC1mYmNmLTExZjEtYmFhYi05YmUyZGVhNDZlYzItcmltZy13MTIwMC1oNjAwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzcwMDU5NQ.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-21T00:13:23+05:30"
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "8575a0748a075947",
@@ -1890,7 +1844,7 @@
     "title": "THE BIG COUNTDOWN NYE 2027",
     "description": "",
     "start": "2026-12-31T00:00:00+05:30",
-    "end": "2026-12-31T23:59:59+05:30",
+    "end": "2027-01-01T23:59:59+05:30",
     "all_day": true,
     "time_known": false,
     "venue": "The Leela Bhartiya City Bengaluru - Hotel Conventions Residences, Thanisandra Main Road, Thirumenahalli, Devin Paradise Enclave, Kannuru, Bengaluru, Karnataka, India",
@@ -1906,7 +1860,7 @@
     "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjI4ZGU1MTgzNTZhLmpwZw.avif",
     "source": "allevents",
     "also_on": [],
-    "fetched_at": "2026-12-22T12:25:27+05:30"
+    "fetched_at": "2026-12-23T12:25:00+05:30"
   },
   {
     "id": "7b767258eb6d0f2f",
